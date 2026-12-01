@@ -1,0 +1,36 @@
+{
+  "selftest": "reports/l10/step1-cli-selftest.json",
+  "step2": "reports/l10/step2-calibrate-summary.json",
+  "step3": "reports/calibration-l09_labels.laboratory-20261201T134745.json",
+  "original_step3": "reports/calibration-l09_labels.laboratory-20261201T132416.json",
+  "same_case_verdicts_as_original": true,
+  "new_configuration": {
+    "judge_model": "ollama:llama3.1:8b",
+    "runs": 5,
+    "temperature": 0.0,
+    "judge_format": "schema",
+    "parse_mode": "strict_schema"
+  },
+  "agreement": [
+    5,
+    12
+  ],
+  "self_consistency": [
+    12,
+    12
+  ],
+  "json_valid": [
+    60,
+    60
+  ],
+  "quote_found": [
+    55,
+    60
+  ],
+  "elapsed_seconds": 116.7420279700018,
+  "seconds_per_call": 1.9457004661666966,
+  "two_call_seconds_per_evaluation_estimate": 3.891400932333393,
+  "two_call_seconds_per_calibration_estimate": 233.4840559400036,
+  "additional_real_local_inference_calls_this_turn": 67,
+  "mocked_error_handling_checks": "strict schema errors are ERROR, raw retained, all-ERROR case is not self-consistent; no inference calls"
+}

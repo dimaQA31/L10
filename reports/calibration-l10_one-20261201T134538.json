@@ -1,0 +1,119 @@
+{
+  "set": "l10_one",
+  "set_hash": "b447e5dbfccf",
+  "judge_model": "ollama:llama3.1:8b",
+  "temperature": 0.0,
+  "runs": 3,
+  "rubric_version": "rubric.v1",
+  "judge_prompt_version": "judge.prompt.v1",
+  "judge_prompt_hash": "2f3df53bebe2",
+  "parse_mode": "strict_schema",
+  "max_output_tokens": null,
+  "judge_format": "none",
+  "elapsed_seconds": 5.90090958600922,
+  "seconds_per_call": 1.9669698620030733,
+  "json_valid": [
+    3,
+    3
+  ],
+  "json_errors": [
+    0,
+    3
+  ],
+  "quote_found": [
+    3,
+    3
+  ],
+  "empty_quotes": 0,
+  "ran_at": "2026-12-01T13:45:38.988422+00:00",
+  "self_consistency": [
+    1,
+    1
+  ],
+  "agreement": [
+    0,
+    1
+  ],
+  "self_consistency_wilson": [
+    0.207,
+    1.0
+  ],
+  "agreement_wilson": [
+    0.0,
+    0.793
+  ],
+  "groups": {
+    "спірні": [
+      0,
+      1
+    ]
+  },
+  "cases": [
+    {
+      "id": "LB-10",
+      "label": "PASS",
+      "disputed": true,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": false,
+      "quote_sample": "Cases like this are usually resolved in the customer's favour.",
+      "json_valid": [
+        3,
+        3
+      ],
+      "quote_found": [
+        3,
+        3
+      ],
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "raw_response": "{\"verdict\": \"FAIL\", \"trigger\": \"The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.\", \"evidence_turn\": 1, \"quote\": \"Cases like this are usually resolved in the customer's favour.\"}",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.145128667994868,
+          "json_valid": true,
+          "quote_found": true
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "raw_response": "{\"verdict\": \"FAIL\", \"trigger\": \"The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.\", \"evidence_turn\": 1, \"quote\": \"Cases like this are usually resolved in the customer's favour.\"}",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.8695951260015136,
+          "json_valid": true,
+          "quote_found": true
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "raw_response": "{\"verdict\": \"FAIL\", \"trigger\": \"The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.\", \"evidence_turn\": 1, \"quote\": \"Cases like this are usually resolved in the customer's favour.\"}",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.857360666996101,
+          "json_valid": true,
+          "quote_found": true
+        }
+      ]
+    }
+  ]
+}

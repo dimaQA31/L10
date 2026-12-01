@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-12-01T15:07:57.110632+01:00",
+  "status": "artifact checks passed; calibration quality failed as documented",
+  "checks": {
+    "syntax:judge.py": true,
+    "syntax:tools/calibrate_run.py": true,
+    "syntax:tools/compare_judges.py": true,
+    "new_step3_raw_json_and_quote_counts_verified": true,
+    "strict_parse_errors_raw_preservation_and_all_error_stability_mock_checks_passed": true,
+    "exact_cli_selftest_passed": true,
+    "exact_step2:schema": true,
+    "exact_step2:none": true,
+    "cost_and_unimplemented_two_call_estimates_verified": true,
+    "original_unchanged:sets/l09_labels.jsonl": true,
+    "original_unchanged:sets/l09_labels.laboratory.jsonl": true,
+    "original_unchanged:judge-trust-statement.md": true,
+    "original_unchanged:judge-trust-statement.lab.md": true,
+    "original_unchanged:reports/calibration-l09_labels-20261126T114554.json": true,
+    "original_unchanged:reports/calibration-l09_labels.laboratory-20261201T132416.json": true,
+    "all_local_document_links_exist": 91,
+    "git_diff_check": true,
+    "generated_artifacts_contain_no_env_credentials": true,
+    "actual_local_calibration_calls_cumulative": 180,
+    "actual_additional_selftest_and_probe_calls_cumulative": 21,
+    "cloud_rerun_calls": 0,
+    "step4_same_set_and_wilson_rule_verified": true,
+    "step4_all_misses_opened_and_hypotheses_checked": true,
+    "step4_elapsed_printing_verified_for_missing_and_present_values": true,
+    "step5_release_calls_recounted": [
+      6,
+      30
+    ],
+    "step5_formulas_and_mode_factors_verified": true,
+    "model_calls_in_latest_steps_4_5": 0,
+    "real_local_calls_for_steps_1_3_verification": 67,
+    "laboratory_completion_checklist": [
+      8,
+      8
+    ],
+    "step6_required_draft_sections_and_opposite_mandate_verified": true,
+    "step6_two_call_treatment_marked_unimplemented_and_uncalibrated": true,
+    "model_calls_in_latest_step_6": 0
+  }
+}

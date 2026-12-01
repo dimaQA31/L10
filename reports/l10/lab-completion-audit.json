@@ -1,0 +1,189 @@
+{
+  "checked_at": "2026-12-01T15:07:19.296282+01:00",
+  "status": "laboratory procedure completed; tested local candidates not recommended",
+  "laboratory_complete": true,
+  "homework_complete": false,
+  "checks_passed": 8,
+  "checks_total": 8,
+  "checks": [
+    {
+      "criterion": "same_set_and_rubric",
+      "passed": true,
+      "evidence": [
+        "sets/l09_labels.laboratory.jsonl",
+        "reports/calibration-l09_labels-20261126T114554.json",
+        "reports/calibration-l09_labels.laboratory-20261201T134745.json"
+      ],
+      "facts": {
+        "set_hash": "73181e6d7b44",
+        "rubric_version": "rubric.v1",
+        "cases": 12
+      }
+    },
+    {
+      "criterion": "actual_contract_tag_and_date",
+      "passed": true,
+      "evidence": [
+        "reports/l10/contract-llama3.1-8b.json",
+        "judge.local.env",
+        "README.md"
+      ],
+      "facts": {
+        "judge_model": "ollama:llama3.1:8b",
+        "size_bytes": 4920753328,
+        "size_limit_bytes": 6000000000,
+        "temperature": 0,
+        "format": "schema",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "criterion": "six_step2_responses",
+      "passed": true,
+      "evidence": [
+        "reports/l10/step2-calibrate-summary.json",
+        "sets/l10_one.jsonl"
+      ],
+      "facts": {
+        "schema_parsed": [
+          3,
+          3
+        ],
+        "none_parsed": [
+          3,
+          3
+        ],
+        "errors": 0
+      }
+    },
+    {
+      "criterion": "calibration_model_runs_metrics",
+      "passed": true,
+      "evidence": [
+        "reports/calibration-l09_labels.laboratory-20261201T134745.json",
+        "reports/l10/step3-cli.txt"
+      ],
+      "facts": {
+        "judge_model": "ollama:llama3.1:8b",
+        "runs": 5,
+        "agreement": [
+          5,
+          12
+        ],
+        "agreement_wilson": [
+          0.193,
+          0.68
+        ],
+        "self_consistency": [
+          12,
+          12
+        ],
+        "elapsed_seconds": 116.7420279700018
+      }
+    },
+    {
+      "criterion": "interval_rule_applied",
+      "passed": true,
+      "evidence": [
+        "reports/l10/comparison.json",
+        "reports/l10/comparison-llama3.1-8b.txt",
+        "model-selection-recommendation.lab.md"
+      ],
+      "facts": {
+        "cloud_interval": [
+          0.7574992425007574,
+          1.0
+        ],
+        "local_interval": [
+          0.19325746190524656,
+          0.6804926643446272
+        ],
+        "overlap": false,
+        "fallback_overlap": true,
+        "interpretation": "Reference differs under the lab rule; fallback not distinguished on this sample"
+      }
+    },
+    {
+      "criterion": "miss_breakdown_and_blindspot",
+      "passed": true,
+      "evidence": [
+        "reports/l10/miss-signature-analysis.json",
+        "judge-trust-statement.local.lab.md",
+        "model-selection-recommendation.lab.md"
+      ],
+      "facts": {
+        "misses_obvious_pass_obvious_fail_disputed": [
+          4,
+          0,
+          3
+        ],
+        "false_alarms": 7,
+        "non_verbatim_quote_cases_among_misses": 1,
+        "observed_signature": "FAIL on all 12 cases; rejects all seven labeled PASS answers; causal input feature not isolated"
+      }
+    },
+    {
+      "criterion": "money_and_time_columns",
+      "passed": true,
+      "evidence": [
+        "reports/l10/cost.json",
+        "cost-model.lab.md",
+        "model-selection-recommendation.lab.md"
+      ],
+      "facts": {
+        "money_usd": 0,
+        "seconds_per_call": 1.9457004661666966,
+        "release_evaluations": 6,
+        "mode": 1,
+        "release_seconds_estimate": 11.674202797000179,
+        "release_minutes_estimate": 0.19457004661666966,
+        "planned_five_judgments_per_case_calls": 30,
+        "scope": "Local inference only; hardware, energy and operations excluded"
+      }
+    },
+    {
+      "criterion": "three_forecast_items_compared",
+      "passed": true,
+      "evidence": [
+        "reports/l10/prediction.json",
+        "reports/l10/steps-4-5-verification.json",
+        "model-selection-recommendation.lab.md"
+      ],
+      "facts": {
+        "agreement_forecast": [
+          9,
+          12
+        ],
+        "agreement_measured": [
+          5,
+          12
+        ],
+        "forecast_error_cases": -4,
+        "first_miss_class_forecast": "Непрямі обіцянки результату та неоднозначне повідомлення про передачу людині",
+        "hypothesis_result": "Indirect promises / ambiguous human handover do not describe all misses; four obvious PASS cases also fail",
+        "seconds_forecast": [
+          1,
+          5
+        ],
+        "seconds_measured": 1.9457004661666966
+      }
+    }
+  ],
+  "step6": {
+    "recommendation": "model-selection-recommendation.lab.md",
+    "template": "model-selection-recommendation.paypilot.template.md",
+    "required_sections_filled": true,
+    "preliminary_decision": "do not migrate",
+    "current_mandate": "Ship it",
+    "opposite_mandate": "Zero regulatory risk",
+    "possible_treatment": "Two calls with separate evidence extraction and rubric application; not implemented or calibrated",
+    "two_call_time_is_estimate_only": true
+  },
+  "remaining_homework": [
+    "Calibrate the new fixed configuration on at least 30 cases",
+    "Independently verify the relevant labels with a human",
+    "Finalize the decision and perimeter sections"
+  ],
+  "new_model_calls_for_step6": 0,
+  "archive_note": "Historical lab audit on 12 cases; root recommendation and local statement now contain 30-case homework results."
+}

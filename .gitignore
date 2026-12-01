@@ -1,0 +1,9 @@
+reports/*
+!reports/l10/
+!reports/l10-homework/
+!reports/calibration-l09_labels-*.json
+!reports/calibration-l09_labels.laboratory-*.json
+!reports/calibration-l10_one-*.json
+.env
+__pycache__/
+/.local/

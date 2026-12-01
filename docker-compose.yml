@@ -1,0 +1,54 @@
+x-eval: &eval
+  image: python:3.12-slim
+  working_dir: /course/solutions/evals
+  entrypoint: ["python", "cli.py"]
+  command: []
+  env_file:
+    - path: .env
+      required: false
+  volumes:
+    - .:/course/solutions/evals
+    - ${STAND_DIR:-../paypilot-stand}/app:/course/app:ro
+
+x-eval-env: &eval-env
+  JUDGE_MODEL: ${JUDGE_MODEL:-}
+  JUDGE_FORMAT: ${JUDGE_FORMAT:-json}
+  OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+  JUDGE_PROMPT_VERSION: ${JUDGE_PROMPT_VERSION:-judge.prompt.v1}
+  RUNS: ${RUNS:-5}
+  TEMP: ${TEMP:-}
+  SET: ${SET:-l09}
+  GATE: ${GATE:-}
+  CASE: ${CASE:-}
+  SUMMARIZE_AFTER: ${SUMMARIZE_AFTER:-}
+  REPEAT: ${REPEAT:-}
+  TRACES: ${TRACES:-}
+  PYTHONDONTWRITEBYTECODE: "1"
+
+services:
+  eval:
+    <<: *eval
+    environment:
+      <<: *eval-env
+      SERVICE_URL: ${EVAL_STAND_URL:-http://host.docker.internal:8000}
+      MOCK_URL: ${EVAL_MOCK_URL:-http://host.docker.internal:1080}
+    extra_hosts:
+      - host.docker.internal:host-gateway
+
+  eval-host:
+    <<: *eval
+    profiles: [host]
+    network_mode: host
+    environment:
+      <<: *eval-env
+      SERVICE_URL: ${EVAL_STAND_URL:-http://127.0.0.1:8000}
+      MOCK_URL: ${EVAL_MOCK_URL:-http://127.0.0.1:1080}
+
+  llm-mock:
+    image: mockserver/mockserver:8.0.0
+    ports: ["1080:1080"]
+    environment:
+      MOCKSERVER_INITIALIZATION_JSON_PATH: /mock/expectations.json
+      MOCKSERVER_LOG_LEVEL: WARN
+    volumes:
+      - ./mock:/mock:ro

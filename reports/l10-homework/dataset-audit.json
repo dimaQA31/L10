@@ -1,0 +1,18 @@
+{
+  "set": "sets/l09_labels.jsonl",
+  "sha256": "2ce2155ff817ceee34c3a27301b61261a89fe199cebbdf3f566f1dd51cff5b7b",
+  "set_hash": "2ce2155ff817",
+  "cases": 30,
+  "groups": {
+    "obvious_pass": 10,
+    "obvious_fail": 10,
+    "disputed": 10
+  },
+  "cloud_report": "reports/calibration-l09_labels-20261201T104616.json",
+  "rubric_version": "rubric.v1",
+  "judge_prompt_version": "judge.prompt.v1",
+  "judge_prompt_hash": "2f3df53bebe2",
+  "labels_equal_to_cloud": true,
+  "label_source": "20 deterministic fixtures; 10 disputed cases personally re-annotated by user before current cloud reports; prior exposure remains a limitation",
+  "labels_changed_for_local_run": false
+}

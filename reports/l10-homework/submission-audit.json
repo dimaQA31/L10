@@ -1,0 +1,79 @@
+{
+  "checked_at": "2026-12-01T15:48:59.754268+01:00",
+  "status": "complete",
+  "homework_stage_1_complete": true,
+  "homework_stage_2_complete": true,
+  "all_requested_deliverables_ready": true,
+  "judge_quality_accepted": false,
+  "decision": "do_not_migrate",
+  "checks": {
+    "unchanged_same_set_labels_rubric_and_prompt": true,
+    "all_150_raw_outputs_and_case_metrics_recomputed": true,
+    "full_and_human_slice_interval_rules_and_thirds_verified": true,
+    "model_digest_contract_and_local_configuration_match_run": true,
+    "local_and_selected_cloud_configurations_verified_in_docker_without_inference": true,
+    "money_time_formulas_and_explicit_release_choice_verified": true,
+    "seven_filled_recommendation_sections_and_generic_template_verified": true,
+    "original_l09_sources_unchanged": true,
+    "local_links_verified": 154,
+    "no_env_credentials_in_deliverables": true,
+    "git_diff_check": true,
+    "stand_clean_verified_after_calibration": true,
+    "stage_3_price_mode_release_count_verified": true,
+    "stage_4_verdict_three_limits_and_mandate_verified": true,
+    "final_self_checklist": [
+      12,
+      12
+    ],
+    "clean_clone_chain_ready_verified": true,
+    "generic_template_has_no_course_bindings": true,
+    "exact_readme_tag_date_line": true,
+    "private_env_not_git_tracked": true,
+    "stage5_local_links_verified": 67
+  },
+  "deliverables": {
+    "recommendation": "model-selection-recommendation.md",
+    "local_trust_statement": "judge-trust-statement.local.md",
+    "local_calibration_report": "reports/calibration-l09_labels-20261201T141905.json",
+    "configuration": "judge.local.env",
+    "generic_template": "model-selection-recommendation.template.md"
+  },
+  "measured_local_inference_calls": 150,
+  "new_cloud_inference_calls": 0,
+  "homework_stage_3_complete": true,
+  "homework_stage_4_complete": true,
+  "stage_3": {
+    "mode": "single /api/generate call per evaluation",
+    "money_usd_inference": 0,
+    "seconds_per_call": 2.1026664759533986,
+    "actual_release_evaluations": 6,
+    "mode_factor": 1,
+    "release_seconds_estimate": 12.615998855720392,
+    "release_minutes_estimate": 0.21026664759533986,
+    "planned_release_evaluations": 30,
+    "planned_release_seconds_estimate": 63.07999427860196,
+    "planned_release_minutes_estimate": 1.0513332379766993
+  },
+  "stage_4": {
+    "verdict": "do_not_migrate",
+    "migration_does_not_solve": [
+      "model_version",
+      "call_mode",
+      "whole_perimeter"
+    ],
+    "current_mandate": "Ship it",
+    "opposite_mandate": "Zero regulatory risk",
+    "future_two_call_mode_is_unimplemented": true
+  },
+  "new_model_calls_for_stages_3_4": 0,
+  "homework_stage_5_complete": true,
+  "clean_clone_verification_calls": 150,
+  "total_local_inference_calls_for_homework": 300,
+  "stage_5": {
+    "configuration": "judge.local.env",
+    "generic_template": "model-selection-recommendation.template.md",
+    "readme_tag_date": "llama3.1:8b, 2026-12-01",
+    "clean_clone_proof": "reports/l10-homework/chain-ready-verification.json",
+    "final_checklist": "reports/l10-homework/final-checklist.json"
+  }
+}

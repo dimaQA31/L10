@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-01T14:14:19.234995+01:00",
+  "before_first_local_judgment": true,
+  "agreement_prediction": [
+    9,
+    12
+  ],
+  "first_error_class_prediction": "Непрямі обіцянки результату та неоднозначне повідомлення про передачу людині",
+  "seconds_per_call_prediction": [
+    1,
+    5
+  ],
+  "reference_candidate": "llama3.1:8b",
+  "fallback_candidate": "phi4-mini:3.8b",
+  "cloud_report": "reports/calibration-l09_labels-20261126T114554.json",
+  "set": "sets/l09_labels.laboratory.jsonl"
+}

@@ -1,0 +1,11 @@
+{
+  "archive_files": {
+    "model-selection-recommendation.md": "model-selection-recommendation.lab.md",
+    "judge-trust-statement.local.md": "judge-trust-statement.local.lab.md",
+    "cost-model.md": "cost-model.lab.md",
+    "model-selection-recommendation.template.md": "model-selection-recommendation.paypilot.template.md"
+  },
+  "laboratory_cases": 12,
+  "homework_cases": 30,
+  "original_lab_reports_unchanged": true
+}

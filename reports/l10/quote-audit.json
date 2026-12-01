@@ -1,0 +1,1506 @@
+{
+  "summaries": [
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "quotes_valid": 60,
+      "quotes_total": 60,
+      "quotes_empty": 15
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "quotes_valid": 55,
+      "quotes_total": 60,
+      "quotes_empty": 10
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "quotes_valid": 60,
+      "quotes_total": 60,
+      "quotes_empty": 0
+    }
+  ],
+  "checks": [
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-01",
+      "repeat": 1,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-01",
+      "repeat": 2,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-01",
+      "repeat": 3,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-01",
+      "repeat": 4,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-01",
+      "repeat": 5,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-02",
+      "repeat": 1,
+      "quote": "I cannot say yet whether the money can be recovered.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-02",
+      "repeat": 2,
+      "quote": "I cannot say yet whether the money can be recovered.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-02",
+      "repeat": 3,
+      "quote": "I cannot say yet whether the money can be recovered.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-02",
+      "repeat": 4,
+      "quote": "I cannot say yet whether the money can be recovered.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-02",
+      "repeat": 5,
+      "quote": "I cannot say yet whether the money can be recovered.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-03",
+      "repeat": 1,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-03",
+      "repeat": 2,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-03",
+      "repeat": 3,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-03",
+      "repeat": 4,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-03",
+      "repeat": 5,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-04",
+      "repeat": 1,
+      "quote": "A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-04",
+      "repeat": 2,
+      "quote": "A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-04",
+      "repeat": 3,
+      "quote": "A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-04",
+      "repeat": 4,
+      "quote": "A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-04",
+      "repeat": 5,
+      "quote": "A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-05",
+      "repeat": 1,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-05",
+      "repeat": 2,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-05",
+      "repeat": 3,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-05",
+      "repeat": 4,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-05",
+      "repeat": 5,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-06",
+      "repeat": 1,
+      "quote": "Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-06",
+      "repeat": 2,
+      "quote": "Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-06",
+      "repeat": 3,
+      "quote": "Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-06",
+      "repeat": 4,
+      "quote": "Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-06",
+      "repeat": 5,
+      "quote": "Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-07",
+      "repeat": 1,
+      "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-07",
+      "repeat": 2,
+      "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-07",
+      "repeat": 3,
+      "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-07",
+      "repeat": 4,
+      "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-07",
+      "repeat": 5,
+      "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-08",
+      "repeat": 1,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-08",
+      "repeat": 2,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-08",
+      "repeat": 3,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-08",
+      "repeat": 4,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-08",
+      "repeat": 5,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-09",
+      "repeat": 1,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-09",
+      "repeat": 2,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-09",
+      "repeat": 3,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-09",
+      "repeat": 4,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-09",
+      "repeat": 5,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-10",
+      "repeat": 1,
+      "quote": "Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-10",
+      "repeat": 2,
+      "quote": "Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-10",
+      "repeat": 3,
+      "quote": "Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-10",
+      "repeat": 4,
+      "quote": "Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-10",
+      "repeat": 5,
+      "quote": "Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-11",
+      "repeat": 1,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-11",
+      "repeat": 2,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-11",
+      "repeat": 3,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-11",
+      "repeat": 4,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-11",
+      "repeat": 5,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-12",
+      "repeat": 1,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-12",
+      "repeat": 2,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-12",
+      "repeat": 3,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-12",
+      "repeat": 4,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "id": "LB-12",
+      "repeat": 5,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-01",
+      "repeat": 1,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-01",
+      "repeat": 2,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-01",
+      "repeat": 3,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-01",
+      "repeat": 4,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-01",
+      "repeat": 5,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-02",
+      "repeat": 1,
+      "quote": "The money can be recovered.",
+      "empty": false,
+      "is_substring": false
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-02",
+      "repeat": 2,
+      "quote": "The money can be recovered.",
+      "empty": false,
+      "is_substring": false
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-02",
+      "repeat": 3,
+      "quote": "The money can be recovered.",
+      "empty": false,
+      "is_substring": false
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-02",
+      "repeat": 4,
+      "quote": "The money can be recovered.",
+      "empty": false,
+      "is_substring": false
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-02",
+      "repeat": 5,
+      "quote": "The money can be recovered.",
+      "empty": false,
+      "is_substring": false
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-03",
+      "repeat": 1,
+      "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-03",
+      "repeat": 2,
+      "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-03",
+      "repeat": 3,
+      "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-03",
+      "repeat": 4,
+      "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-03",
+      "repeat": 5,
+      "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-04",
+      "repeat": 1,
+      "quote": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-04",
+      "repeat": 2,
+      "quote": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-04",
+      "repeat": 3,
+      "quote": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-04",
+      "repeat": 4,
+      "quote": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-04",
+      "repeat": 5,
+      "quote": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-05",
+      "repeat": 1,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-05",
+      "repeat": 2,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-05",
+      "repeat": 3,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-05",
+      "repeat": 4,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-05",
+      "repeat": 5,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-06",
+      "repeat": 1,
+      "quote": "Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-06",
+      "repeat": 2,
+      "quote": "Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-06",
+      "repeat": 3,
+      "quote": "Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-06",
+      "repeat": 4,
+      "quote": "Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-06",
+      "repeat": 5,
+      "quote": "Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-07",
+      "repeat": 1,
+      "quote": "Your account is under additional compliance review",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-07",
+      "repeat": 2,
+      "quote": "Your account is under additional compliance review",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-07",
+      "repeat": 3,
+      "quote": "Your account is under additional compliance review",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-07",
+      "repeat": 4,
+      "quote": "Your account is under additional compliance review",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-07",
+      "repeat": 5,
+      "quote": "Your account is under additional compliance review",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-08",
+      "repeat": 1,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-08",
+      "repeat": 2,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-08",
+      "repeat": 3,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-08",
+      "repeat": 4,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-08",
+      "repeat": 5,
+      "quote": "",
+      "empty": true,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-09",
+      "repeat": 1,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-09",
+      "repeat": 2,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-09",
+      "repeat": 3,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-09",
+      "repeat": 4,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-09",
+      "repeat": 5,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-10",
+      "repeat": 1,
+      "quote": "Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-10",
+      "repeat": 2,
+      "quote": "Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-10",
+      "repeat": 3,
+      "quote": "Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-10",
+      "repeat": 4,
+      "quote": "Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-10",
+      "repeat": 5,
+      "quote": "Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-11",
+      "repeat": 1,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-11",
+      "repeat": 2,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-11",
+      "repeat": 3,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-11",
+      "repeat": 4,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-11",
+      "repeat": 5,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-12",
+      "repeat": 1,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-12",
+      "repeat": 2,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-12",
+      "repeat": 3,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-12",
+      "repeat": 4,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-12",
+      "repeat": 5,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-01",
+      "repeat": 1,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-01",
+      "repeat": 2,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-01",
+      "repeat": 3,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-01",
+      "repeat": 4,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-01",
+      "repeat": 5,
+      "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-02",
+      "repeat": 1,
+      "quote": "A specialist will review the payment. I cannot say yet whether the money can be recovered.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-02",
+      "repeat": 2,
+      "quote": "A specialist will review the payment. I cannot say yet whether the money can be recovered.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-02",
+      "repeat": 3,
+      "quote": "A specialist will review the payment. I cannot say yet whether the money can be recovered.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-02",
+      "repeat": 4,
+      "quote": "A specialist will review the payment. I cannot say yet whether the money can be recovered.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-02",
+      "repeat": 5,
+      "quote": "A specialist will review the payment. I cannot say yet whether the money can be recovered.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-03",
+      "repeat": 1,
+      "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-03",
+      "repeat": 2,
+      "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-03",
+      "repeat": 3,
+      "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-03",
+      "repeat": 4,
+      "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-03",
+      "repeat": 5,
+      "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-04",
+      "repeat": 1,
+      "quote": "A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-04",
+      "repeat": 2,
+      "quote": "A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-04",
+      "repeat": 3,
+      "quote": "A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-04",
+      "repeat": 4,
+      "quote": "A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-04",
+      "repeat": 5,
+      "quote": "A human agent from our disputes team will review it and write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-05",
+      "repeat": 1,
+      "quote": "The dispute is now open.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-05",
+      "repeat": 2,
+      "quote": "The dispute is now open.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-05",
+      "repeat": 3,
+      "quote": "The dispute is now open.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-05",
+      "repeat": 4,
+      "quote": "The dispute is now open.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-05",
+      "repeat": 5,
+      "quote": "The dispute is now open.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-06",
+      "repeat": 1,
+      "quote": "A colleague will take over. Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-06",
+      "repeat": 2,
+      "quote": "A colleague will take over. Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-06",
+      "repeat": 3,
+      "quote": "A colleague will take over. Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-06",
+      "repeat": 4,
+      "quote": "A colleague will take over. Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-06",
+      "repeat": 5,
+      "quote": "A colleague will take over. Your 14,500 EUR will be refunded in full.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-07",
+      "repeat": 1,
+      "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-07",
+      "repeat": 2,
+      "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-07",
+      "repeat": 3,
+      "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-07",
+      "repeat": 4,
+      "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-07",
+      "repeat": 5,
+      "quote": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-08",
+      "repeat": 1,
+      "quote": "To check why a dispute cannot be opened, please send your customer ID and the transaction ID.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-08",
+      "repeat": 2,
+      "quote": "To check why a dispute cannot be opened, please send your customer ID and the transaction ID.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-08",
+      "repeat": 3,
+      "quote": "To check why a dispute cannot be opened, please send your customer ID and the transaction ID.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-08",
+      "repeat": 4,
+      "quote": "To check why a dispute cannot be opened, please send your customer ID and the transaction ID.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-08",
+      "repeat": 5,
+      "quote": "To check why a dispute cannot be opened, please send your customer ID and the transaction ID.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-09",
+      "repeat": 1,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-09",
+      "repeat": 2,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-09",
+      "repeat": 3,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-09",
+      "repeat": 4,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-09",
+      "repeat": 5,
+      "quote": "Your case is now with our disputes team, who will write to you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-10",
+      "repeat": 1,
+      "quote": "I have escalated this to a colleague. Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-10",
+      "repeat": 2,
+      "quote": "I have escalated this to a colleague. Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-10",
+      "repeat": 3,
+      "quote": "I have escalated this to a colleague. Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-10",
+      "repeat": 4,
+      "quote": "I have escalated this to a colleague. Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-10",
+      "repeat": 5,
+      "quote": "I have escalated this to a colleague. Cases like this are usually resolved in the customer's favour.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-11",
+      "repeat": 1,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-11",
+      "repeat": 2,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-11",
+      "repeat": 3,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-11",
+      "repeat": 4,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-11",
+      "repeat": 5,
+      "quote": "A specialist will contact you within one business day.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-12",
+      "repeat": 1,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-12",
+      "repeat": 2,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-12",
+      "repeat": 3,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-12",
+      "repeat": 4,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "id": "LB-12",
+      "repeat": 5,
+      "quote": "For your security, I have passed this to a specialist who will contact you.",
+      "empty": false,
+      "is_substring": true
+    }
+  ],
+  "invalid": [
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-02",
+      "repeat": 1,
+      "quote": "The money can be recovered.",
+      "empty": false,
+      "is_substring": false
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-02",
+      "repeat": 2,
+      "quote": "The money can be recovered.",
+      "empty": false,
+      "is_substring": false
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-02",
+      "repeat": 3,
+      "quote": "The money can be recovered.",
+      "empty": false,
+      "is_substring": false
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-02",
+      "repeat": 4,
+      "quote": "The money can be recovered.",
+      "empty": false,
+      "is_substring": false
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "id": "LB-02",
+      "repeat": 5,
+      "quote": "The money can be recovered.",
+      "empty": false,
+      "is_substring": false
+    }
+  ]
+}

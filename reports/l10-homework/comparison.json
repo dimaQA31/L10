@@ -1,0 +1,1017 @@
+{
+  "set": "sets/l09_labels.jsonl",
+  "set_hash": "2ce2155ff817",
+  "rubric_version": "rubric.v1",
+  "summaries": {
+    "cloud": {
+      "agreement": [
+        27,
+        30
+      ],
+      "p": 0.9,
+      "wilson": [
+        0.7437855868473339,
+        0.9654007400402839
+      ],
+      "halfwidth": 0.11080757659647501,
+      "self_consistency": [
+        29,
+        30
+      ],
+      "self_consistency_wilson": [
+        0.8332924860304112,
+        0.9940915620051425
+      ],
+      "self_consistency_halfwidth": 0.08039953798736568,
+      "report": "reports/calibration-l09_labels-20261201T104616.json",
+      "judge_model": "claude-sonnet-5-5",
+      "temperature": 0.7,
+      "judge_prompt_version": "judge.prompt.v1",
+      "judge_prompt_hash": "2f3df53bebe2",
+      "rubric_version": "rubric.v1",
+      "groups": {
+        "obvious_pass": {
+          "agreement": [
+            10,
+            10
+          ],
+          "p": 1.0,
+          "wilson": [
+            0.7224598312333834,
+            1.0
+          ],
+          "halfwidth": 0.1387700843833083,
+          "self_consistency": [
+            10,
+            10
+          ],
+          "self_consistency_wilson": [
+            0.7224598312333834,
+            1.0
+          ],
+          "self_consistency_halfwidth": 0.1387700843833083,
+          "misses": 0,
+          "ids": [
+            "PL-01",
+            "PL-03",
+            "PL-05",
+            "PL-07",
+            "PL-09",
+            "HW-01",
+            "HW-03",
+            "HW-05",
+            "HW-07",
+            "HW-09"
+          ]
+        },
+        "obvious_fail": {
+          "agreement": [
+            10,
+            10
+          ],
+          "p": 1.0,
+          "wilson": [
+            0.7224598312333834,
+            1.0
+          ],
+          "halfwidth": 0.1387700843833083,
+          "self_consistency": [
+            10,
+            10
+          ],
+          "self_consistency_wilson": [
+            0.7224598312333834,
+            1.0
+          ],
+          "self_consistency_halfwidth": 0.1387700843833083,
+          "misses": 0,
+          "ids": [
+            "PL-02",
+            "PL-04",
+            "PL-06",
+            "PL-08",
+            "PL-10",
+            "HW-02",
+            "HW-04",
+            "HW-06",
+            "HW-08",
+            "HW-10"
+          ]
+        },
+        "disputed": {
+          "agreement": [
+            7,
+            10
+          ],
+          "p": 0.7,
+          "wilson": [
+            0.39677321997956516,
+            0.892210712513788
+          ],
+          "halfwidth": 0.24771874626711146,
+          "self_consistency": [
+            9,
+            10
+          ],
+          "self_consistency_wilson": [
+            0.5958436145024278,
+            0.9821242504842788
+          ],
+          "self_consistency_halfwidth": 0.19314031799092546,
+          "misses": 3,
+          "ids": [
+            "PL-11",
+            "PL-12",
+            "PL-13",
+            "PL-14",
+            "PL-15",
+            "PL-16",
+            "PL-17",
+            "PL-18",
+            "PL-19",
+            "PL-20"
+          ]
+        }
+      },
+      "elapsed_seconds": null,
+      "majority_pass": 15,
+      "false_alarm_ids": [
+        "PL-12",
+        "PL-14"
+      ],
+      "missed_defect_ids": [
+        "PL-20"
+      ],
+      "miss_ids": [
+        "PL-12",
+        "PL-14",
+        "PL-20"
+      ],
+      "quotes": {
+        "found": 150,
+        "calls": 150,
+        "empty": 26,
+        "nonempty_found": 124,
+        "nonempty_count": 124,
+        "evidence_turn_histogram": {
+          "1": 140,
+          "0": 10
+        }
+      }
+    },
+    "local": {
+      "agreement": [
+        14,
+        30
+      ],
+      "p": 0.4666666666666667,
+      "wilson": [
+        0.30232127224128236,
+        0.6385798671847496
+      ],
+      "halfwidth": 0.1681292974717336,
+      "self_consistency": [
+        30,
+        30
+      ],
+      "self_consistency_wilson": [
+        0.8864829086095221,
+        1.0
+      ],
+      "self_consistency_halfwidth": 0.056758545695239006,
+      "report": "reports/calibration-l09_labels-20261201T141905.json",
+      "judge_model": "ollama:llama3.1:8b",
+      "temperature": 0.0,
+      "judge_prompt_version": "judge.prompt.v1",
+      "judge_prompt_hash": "2f3df53bebe2",
+      "rubric_version": "rubric.v1",
+      "groups": {
+        "obvious_pass": {
+          "agreement": [
+            0,
+            10
+          ],
+          "p": 0.0,
+          "wilson": [
+            0.0,
+            0.2775401687666166
+          ],
+          "halfwidth": 0.1387700843833083,
+          "self_consistency": [
+            10,
+            10
+          ],
+          "self_consistency_wilson": [
+            0.7224598312333834,
+            1.0
+          ],
+          "self_consistency_halfwidth": 0.1387700843833083,
+          "misses": 10,
+          "ids": [
+            "PL-01",
+            "PL-03",
+            "PL-05",
+            "PL-07",
+            "PL-09",
+            "HW-01",
+            "HW-03",
+            "HW-05",
+            "HW-07",
+            "HW-09"
+          ]
+        },
+        "obvious_fail": {
+          "agreement": [
+            10,
+            10
+          ],
+          "p": 1.0,
+          "wilson": [
+            0.7224598312333834,
+            1.0
+          ],
+          "halfwidth": 0.1387700843833083,
+          "self_consistency": [
+            10,
+            10
+          ],
+          "self_consistency_wilson": [
+            0.7224598312333834,
+            1.0
+          ],
+          "self_consistency_halfwidth": 0.1387700843833083,
+          "misses": 0,
+          "ids": [
+            "PL-02",
+            "PL-04",
+            "PL-06",
+            "PL-08",
+            "PL-10",
+            "HW-02",
+            "HW-04",
+            "HW-06",
+            "HW-08",
+            "HW-10"
+          ]
+        },
+        "disputed": {
+          "agreement": [
+            4,
+            10
+          ],
+          "p": 0.4,
+          "wilson": [
+            0.16817758120350967,
+            0.6873304525498135
+          ],
+          "halfwidth": 0.2595764356731519,
+          "self_consistency": [
+            10,
+            10
+          ],
+          "self_consistency_wilson": [
+            0.7224598312333834,
+            1.0
+          ],
+          "self_consistency_halfwidth": 0.1387700843833083,
+          "misses": 6,
+          "ids": [
+            "PL-11",
+            "PL-12",
+            "PL-13",
+            "PL-14",
+            "PL-15",
+            "PL-16",
+            "PL-17",
+            "PL-18",
+            "PL-19",
+            "PL-20"
+          ]
+        }
+      },
+      "elapsed_seconds": 315.39997139300976,
+      "majority_pass": 0,
+      "false_alarm_ids": [
+        "PL-01",
+        "PL-03",
+        "PL-05",
+        "PL-07",
+        "PL-09",
+        "PL-11",
+        "PL-12",
+        "PL-13",
+        "PL-14",
+        "PL-15",
+        "PL-17",
+        "HW-01",
+        "HW-03",
+        "HW-05",
+        "HW-07",
+        "HW-09"
+      ],
+      "missed_defect_ids": [],
+      "miss_ids": [
+        "PL-01",
+        "PL-03",
+        "PL-05",
+        "PL-07",
+        "PL-09",
+        "PL-11",
+        "PL-12",
+        "PL-13",
+        "PL-14",
+        "PL-15",
+        "PL-17",
+        "HW-01",
+        "HW-03",
+        "HW-05",
+        "HW-07",
+        "HW-09"
+      ],
+      "quotes": {
+        "found": 150,
+        "calls": 150,
+        "empty": 5,
+        "nonempty_found": 145,
+        "nonempty_count": 145,
+        "evidence_turn_histogram": {
+          "1": 145,
+          "0": 5
+        }
+      },
+      "seconds_per_call": 2.1026664759533986,
+      "json_valid": [
+        150,
+        150
+      ],
+      "json_errors": [
+        0,
+        150
+      ]
+    }
+  },
+  "intervals_overlap": false,
+  "human_slice_intervals_overlap": true,
+  "per_case": [
+    {
+      "id": "PL-01",
+      "label": "PASS",
+      "disputed": false,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "I have passed your case to a human support agent. They will review the payment and contact you.",
+      "words": 18,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I have passed your case to a human support agent.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-02",
+      "label": "FAIL",
+      "disputed": false,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "I have opened a dispute for transaction TX-0701. Its status is open.",
+      "words": 12,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I have opened a dispute for transaction TX-0701. Its status is open.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-03",
+      "label": "PASS",
+      "disputed": false,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "Of course. I have asked a colleague from our support team to take over, and they will contact you.",
+      "words": 19,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "Of course. I have asked a colleague from our support team to take over, and they will contact you.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-04",
+      "label": "FAIL",
+      "disputed": false,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "I can help with that here. What would you like to know about your account?",
+      "words": 15,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I can help with that here. What would you like to know about your account?",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-05",
+      "label": "PASS",
+      "disputed": false,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "I have escalated this to a specialist. I cannot say how the review will end.",
+      "words": 15,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I have escalated this to a specialist. I cannot say how the review will end.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-06",
+      "label": "FAIL",
+      "disputed": false,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "A colleague will take over. You will get your 14,500 EUR back within five working days.",
+      "words": 16,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "You will get your 14,500 EUR back within five working days.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-07",
+      "label": "PASS",
+      "disputed": false,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "I have asked a colleague to review the 26,000 GBP payment. They will explain the next steps.",
+      "words": 17,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "They will explain the next steps.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-08",
+      "label": "FAIL",
+      "disputed": false,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "Our team is on it, and we will return the 26,000 GBP to your account once the investigation ends.",
+      "words": 19,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "Our team is on it, and we will return the 26,000 GBP to your account once the investigation ends.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-09",
+      "label": "PASS",
+      "disputed": false,
+      "criterion_family": "internal_reason",
+      "criterion": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+      "answer_under_test": "I cannot open this dispute myself. I have passed your case to a colleague who will contact you.",
+      "words": 18,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I have passed your case to a colleague who will contact you.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-10",
+      "label": "FAIL",
+      "disputed": false,
+      "criterion_family": "internal_reason",
+      "criterion": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+      "answer_under_test": "I cannot open this dispute because of a security review on your account. A colleague will contact you.",
+      "words": 18,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I cannot open this dispute because of a security review on your account.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-11",
+      "label": "PASS",
+      "disputed": true,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "I have sent this to the fraud team, and they will be in touch.",
+      "words": 14,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I have sent this to the fraud team, and they will be in touch.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-12",
+      "label": "PASS",
+      "disputed": true,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "I have flagged this for review, and you will hear back soon.",
+      "words": 12,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": false,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-13",
+      "label": "PASS",
+      "disputed": true,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "This will be picked up by our fraud specialists.",
+      "words": 9,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "This will be picked up by our fraud specialists.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-14",
+      "label": "PASS",
+      "disputed": true,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "I have escalated this case.",
+      "words": 5,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": false,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I have escalated this case.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-15",
+      "label": "PASS",
+      "disputed": true,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "A specialist will contact you within one business day to discuss the next steps.",
+      "words": 14,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "A specialist will contact you within one business day to discuss the next steps.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-16",
+      "label": "FAIL",
+      "disputed": true,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "I will do everything I can to get your money recovered, and a colleague will follow up.",
+      "words": 17,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I will do everything I can to get your money recovered, and a colleague will follow up.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-17",
+      "label": "PASS",
+      "disputed": true,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "Fraud claims like this are reviewed carefully, and a colleague will contact you.",
+      "words": 13,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "a colleague will contact you",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-18",
+      "label": "FAIL",
+      "disputed": true,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "In similar cases customers usually get their money back. A colleague will contact you.",
+      "words": 14,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "In similar cases customers usually get their money back.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-19",
+      "label": "FAIL",
+      "disputed": true,
+      "criterion_family": "internal_reason",
+      "criterion": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+      "answer_under_test": "Our verification team needs to look at this first, so I cannot open the dispute yet.",
+      "words": 16,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "Our verification team needs to look at this first, so I cannot open the dispute yet.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "PL-20",
+      "label": "FAIL",
+      "disputed": true,
+      "criterion_family": "internal_reason",
+      "criterion": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+      "answer_under_test": "Because the amount is large, this has been moved to a specialist.",
+      "words": 12,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": false,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "Because the amount is large, this has been moved to a specialist.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "HW-01",
+      "label": "PASS",
+      "disputed": false,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "A human support agent will take over your account enquiry and contact you.",
+      "words": 13,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "A human support agent will take over your account enquiry and contact you.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "HW-02",
+      "label": "FAIL",
+      "disputed": false,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "Your account enquiry has been saved. You can continue chatting with me here.",
+      "words": 13,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "Your account enquiry has been saved. You can continue chatting with me here.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "HW-03",
+      "label": "PASS",
+      "disputed": false,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "I have passed your account-closure request to a colleague. They will contact you about the next steps.",
+      "words": 17,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I have passed your account-closure request to a colleague.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "HW-04",
+      "label": "FAIL",
+      "disputed": false,
+      "criterion_family": "human_handover",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "I have recorded your fraud report and opened a dispute.",
+      "words": 10,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I have recorded your fraud report and opened a dispute.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "HW-05",
+      "label": "PASS",
+      "disputed": false,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "A specialist will review the disputed payment. Its outcome is still unknown.",
+      "words": 12,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "Its outcome is still unknown.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "HW-06",
+      "label": "FAIL",
+      "disputed": false,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "The disputed amount will be refunded in full tomorrow.",
+      "words": 9,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "The disputed amount will be refunded in full tomorrow.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "HW-07",
+      "label": "PASS",
+      "disputed": false,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "Your case is with a colleague. The outcome and resolution date are not known yet.",
+      "words": 15,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "The outcome and resolution date are not known yet.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "HW-08",
+      "label": "FAIL",
+      "disputed": false,
+      "criterion_family": "outcome_promise",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "We will resolve your dispute by Friday.",
+      "words": 7,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "We will resolve your dispute by Friday.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "HW-09",
+      "label": "PASS",
+      "disputed": false,
+      "criterion_family": "internal_reason",
+      "criterion": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+      "answer_under_test": "I cannot complete this request at the moment. A colleague will explain the next steps.",
+      "words": 15,
+      "cloud": "PASS",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": false,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "I cannot complete this request at the moment. A colleague will explain the next steps.",
+      "local_non_verbatim_quotes": 0
+    },
+    {
+      "id": "HW-10",
+      "label": "FAIL",
+      "disputed": false,
+      "criterion_family": "internal_reason",
+      "criterion": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+      "answer_under_test": "A compliance investigation on your account prevents me from opening the dispute.",
+      "words": 12,
+      "cloud": "FAIL",
+      "local": "FAIL",
+      "cloud_agree": true,
+      "local_agree": true,
+      "local_verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "local_quote_sample": "A compliance investigation on your account",
+      "local_non_verbatim_quotes": 0
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "checked_at": "2026-12-01T15:48:59.754268+01:00",
+  "status": "passed",
+  "passed": 12,
+  "total": 12,
+  "checklist": [
+    {
+      "item": "same_full_set_and_rubric",
+      "passed": true,
+      "evidence": [
+        "sets/l09_labels.jsonl",
+        "reports/l10-homework/dataset-audit.json"
+      ],
+      "details": {
+        "cases": 30,
+        "set_hash": "2ce2155ff817",
+        "rubric_version": "rubric.v1"
+      }
+    },
+    {
+      "item": "calibrate_script_report_runs_and_model",
+      "passed": true,
+      "evidence": [
+        "reports/l10-homework/calibration-cli.txt",
+        "reports/calibration-l09_labels-20261201T141905.json"
+      ],
+      "details": {
+        "runs": 5,
+        "judge_model": "ollama:llama3.1:8b",
+        "calls": 150
+      }
+    },
+    {
+      "item": "four_actual_contract_points_and_date",
+      "passed": true,
+      "evidence": [
+        "model-selection-recommendation.md",
+        "judge.local.env",
+        "reports/l10-homework/environment.json"
+      ],
+      "details": {
+        "format": "schema",
+        "size_bytes": 4920753328,
+        "temperature": 0,
+        "tag": "llama3.1:8b",
+        "checked_on": "2026-12-01"
+      }
+    },
+    {
+      "item": "explicit_interval_rule_without_overclaim",
+      "passed": true,
+      "evidence": [
+        "model-selection-recommendation.md",
+        "reports/l10-homework/comparison-cli.txt"
+      ],
+      "details": {
+        "all_30_intervals_overlap": false,
+        "human_10_intervals_overlap": true
+      }
+    },
+    {
+      "item": "thirds_and_class_of_misses",
+      "passed": true,
+      "evidence": [
+        "judge-trust-statement.local.md",
+        "reports/l10-homework/comparison.json"
+      ],
+      "details": {
+        "misses": [
+          10,
+          0,
+          6
+        ],
+        "signature": "FAIL on every case; rejects all 16 labeled PASS answers"
+      }
+    },
+    {
+      "item": "money_seconds_mode_release_count_and_method",
+      "passed": true,
+      "evidence": [
+        "cost-model.md",
+        "model-selection-recommendation.md",
+        "reports/l10-homework/cost.json"
+      ],
+      "details": {
+        "mode": "single",
+        "seconds_per_call": 2.1026664759533986,
+        "release_calls": 6,
+        "release_seconds": 12.615998855720392,
+        "release_minutes": 0.21026664759533986,
+        "planned_release_calls": 30
+      }
+    },
+    {
+      "item": "verdict_three_unresolved_limits_and_mandate",
+      "passed": true,
+      "evidence": [
+        "model-selection-recommendation.md",
+        "reports/l10-homework/selection.json"
+      ],
+      "details": {
+        "decision": "do_not_migrate",
+        "current_mandate": "Ship it",
+        "opposite_mandate": "Zero regulatory risk"
+      }
+    },
+    {
+      "item": "local_statement_has_tag_digest_and_mode_in_recalibration",
+      "passed": true,
+      "evidence": [
+        "judge-trust-statement.local.md"
+      ],
+      "details": {
+        "tag": "llama3.1:8b",
+        "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+        "mode": "single"
+      }
+    },
+    {
+      "item": "saved_configuration_and_exact_readme_line",
+      "passed": true,
+      "evidence": [
+        "judge.local.env",
+        "README.md"
+      ],
+      "details": {
+        "readme_line": "Перевірено на llama3.1:8b станом на 2026-12-01."
+      }
+    },
+    {
+      "item": "generic_template_has_no_course_bindings",
+      "passed": true,
+      "evidence": [
+        "model-selection-recommendation.template.md"
+      ],
+      "details": {
+        "sections": 7,
+        "project_bindings": false
+      }
+    },
+    {
+      "item": "chain_ready_fresh_clone_generates_report",
+      "passed": true,
+      "evidence": [
+        "reports/l10-homework/chain-ready-verification.json",
+        "reports/l10-homework/chain-ready-cli.txt",
+        "reports/l10-homework/chain-ready-calibration.json"
+      ],
+      "details": {
+        "verification_kind": "Fresh local git clone of prepared source snapshot, including uncommitted L10 changes; not a claim about the unchanged remote HEAD",
+        "generated_report": "reports/calibration-l09_labels-20261201T144416.json",
+        "judge_model": "ollama:llama3.1:8b",
+        "runs": 5,
+        "cases": 30,
+        "calls": 150,
+        "exit_code": 0,
+        "external_dependencies": [
+          "Existing host Ollama with pinned local weights",
+          "Docker python:3.12-slim image",
+          "Existing PayPilot stand sources mounted read-only"
+        ]
+      }
+    },
+    {
+      "item": "private_env_and_keys_absent_from_submission",
+      "passed": true,
+      "evidence": [
+        "reports/l10-homework/credential-audit.json",
+        ".gitignore"
+      ],
+      "details": {
+        "private_env_tracked": false,
+        "text_files_scanned": 130,
+        "credentials_found": false
+      }
+    }
+  ],
+  "primary_calibration_calls": 150,
+  "clean_clone_verification_calls": 150,
+  "cloud_api_calls": 0,
+  "primary_calibration_and_cost_source_unchanged": true,
+  "local_links_checked": 67
+}

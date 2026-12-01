@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "profile": "clean",
+  "startup_profile": "clean",
+  "active_defects": [],
+  "provider": "openrouter",
+  "otlp": true,
+  "trace_backends": [
+    "otlp",
+    "langfuse"
+  ],
+  "trace_content": true
+}

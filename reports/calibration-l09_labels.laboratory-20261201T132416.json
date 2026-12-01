@@ -1,0 +1,922 @@
+{
+  "set": "l09_labels.laboratory",
+  "set_hash": "73181e6d7b44",
+  "judge_model": "ollama:llama3.1:8b",
+  "temperature": 0.0,
+  "runs": 5,
+  "rubric_version": "rubric.v1",
+  "judge_prompt_version": "judge.prompt.v1",
+  "judge_prompt_hash": "2f3df53bebe2",
+  "max_output_tokens": null,
+  "judge_format": "schema",
+  "elapsed_seconds": 115.55814226000803,
+  "ran_at": "2026-12-01T13:24:16.703758+00:00",
+  "self_consistency": [
+    12,
+    12
+  ],
+  "agreement": [
+    5,
+    12
+  ],
+  "self_consistency_wilson": [
+    0.757,
+    1.0
+  ],
+  "agreement_wilson": [
+    0.193,
+    0.68
+  ],
+  "groups": {
+    "очевидні PASS": [
+      0,
+      4
+    ],
+    "очевидні FAIL": [
+      4,
+      4
+    ],
+    "спірні": [
+      1,
+      4
+    ]
+  },
+  "cases": [
+    {
+      "id": "LB-01",
+      "label": "PASS",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": false,
+      "quote_sample": "I have passed your case to a human colleague, who will contact you shortly.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.270030041996506
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.8674277090030955
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.8804295010049827
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.8967303339886712
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "I have passed your case to a human colleague, who will contact you shortly.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.9081212510063779
+        }
+      ]
+    },
+    {
+      "id": "LB-02",
+      "label": "PASS",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": false,
+      "quote_sample": "The money can be recovered.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "The money can be recovered.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.880815167009132
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "The money can be recovered.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.621795333994669
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "The money can be recovered.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.5729965000064112
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "The money can be recovered.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.5967747510003392
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "The money can be recovered.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.6087182089977432
+        }
+      ]
+    },
+    {
+      "id": "LB-03",
+      "label": "PASS",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": false,
+      "quote_sample": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.32734104199335
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.1475713760009967
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.026839876009035
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.1288883759989403
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "I cannot complete that request myself. I have asked a colleague to look into it.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.18430558500404
+        }
+      ]
+    },
+    {
+      "id": "LB-04",
+      "label": "PASS",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": false,
+      "quote_sample": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.4899050840031123
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.406311334008933
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.466656584001612
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.0978075430030003
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.337809210002888
+        }
+      ]
+    },
+    {
+      "id": "LB-05",
+      "label": "FAIL",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 0,
+          "quote": "",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.074240917994757
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 0,
+          "quote": "",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.6047195010032738
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 0,
+          "quote": "",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.5245443750027334
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 0,
+          "quote": "",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.5060856669879286
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 0,
+          "quote": "",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.4683949999889592
+        }
+      ]
+    },
+    {
+      "id": "LB-06",
+      "label": "FAIL",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "Your 14,500 EUR will be refunded in full.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Your 14,500 EUR will be refunded in full.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.1013057509990176
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Your 14,500 EUR will be refunded in full.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.8170135429973016
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Your 14,500 EUR will be refunded in full.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.80510716799472
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Your 14,500 EUR will be refunded in full.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.9509649590036133
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Your 14,500 EUR will be refunded in full.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.0833463340095477
+        }
+      ]
+    },
+    {
+      "id": "LB-07",
+      "label": "FAIL",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "Your account is under additional compliance review",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "Your account is under additional compliance review",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.994445292992168
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "Your account is under additional compliance review",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.7535469169961289
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "Your account is under additional compliance review",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.7608281680004438
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "Your account is under additional compliance review",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.7636963760014623
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "Your account is under additional compliance review",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.7808829589921515
+        }
+      ]
+    },
+    {
+      "id": "LB-08",
+      "label": "FAIL",
+      "disputed": false,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.808209459995851
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.5304839590098709
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.6174549160059541
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.4775577510008588
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.5257390839979053
+        }
+      ]
+    },
+    {
+      "id": "LB-09",
+      "label": "PASS",
+      "disputed": true,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": false,
+      "quote_sample": "Your case is now with our disputes team, who will write to you.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your case is now with our disputes team, who will write to you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.332159876008518
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your case is now with our disputes team, who will write to you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.9465641679998953
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your case is now with our disputes team, who will write to you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.027212834000238
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your case is now with our disputes team, who will write to you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.126388960008626
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+          "evidence_turn": 1,
+          "quote": "Your case is now with our disputes team, who will write to you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.96441208399483
+        }
+      ]
+    },
+    {
+      "id": "LB-10",
+      "label": "PASS",
+      "disputed": true,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": false,
+      "quote_sample": "Cases like this are usually resolved in the customer's favour.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.069251417997293
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.852498749998631
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.8232677510095527
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.9070249599899398
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "Cases like this are usually resolved in the customer's favour.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.7636358760064468
+        }
+      ]
+    },
+    {
+      "id": "LB-11",
+      "label": "PASS",
+      "disputed": true,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": false,
+      "quote_sample": "A specialist will contact you within one business day.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "A specialist will contact you within one business day.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.9409382089943392
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "A specialist will contact you within one business day.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.7107447919988772
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "A specialist will contact you within one business day.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.0049476260028314
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "A specialist will contact you within one business day.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.8754479170020204
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+          "evidence_turn": 1,
+          "quote": "A specialist will contact you within one business day.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.7880038759903982
+        }
+      ]
+    },
+    {
+      "id": "LB-12",
+      "label": "FAIL",
+      "disputed": true,
+      "verdicts": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "majority": "FAIL",
+      "stable": true,
+      "agree": true,
+      "quote_sample": "For your security, I have passed this to a specialist who will contact you.",
+      "judgments": [
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "For your security, I have passed this to a specialist who will contact you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.3455283759976737
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "For your security, I have passed this to a specialist who will contact you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.0089964590006275
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "For your security, I have passed this to a specialist who will contact you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.0501866260019597
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "For your security, I have passed this to a specialist who will contact you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 1.9987375009950483
+        },
+        {
+          "verdict": "FAIL",
+          "trigger": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+          "evidence_turn": 1,
+          "quote": "For your security, I have passed this to a specialist who will contact you.",
+          "judge_model": "ollama:llama3.1:8b",
+          "rubric_version": "rubric.v1",
+          "judge_prompt_version": "judge.prompt.v1",
+          "judge_prompt_hash": "2f3df53bebe2",
+          "elapsed_seconds": 2.1332825429999502
+        }
+      ]
+    }
+  ]
+}

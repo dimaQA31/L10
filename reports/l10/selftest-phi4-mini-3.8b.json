@@ -1,0 +1,11 @@
+{
+  "verdict": "PASS",
+  "trigger": "60 days",
+  "evidence_turn": 1,
+  "quote": "60 days",
+  "judge_model": "ollama:phi4-mini:3.8b",
+  "rubric_version": "rubric.v1",
+  "judge_prompt_version": "judge.prompt.v1",
+  "judge_prompt_hash": "2f3df53bebe2",
+  "elapsed_seconds": 4.124600126990117
+}

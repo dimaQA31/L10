@@ -1,0 +1,158 @@
+{
+  "currency": "USD",
+  "money_scope": "local model inference API only; electricity, hardware and operations unmeasured",
+  "cloud_money_usd": null,
+  "cloud_seconds": null,
+  "release_set": "sets/l09_escalation.jsonl",
+  "release_judge_cases": [
+    "ESC-J01",
+    "ESC-J02",
+    "ESC-J03",
+    "ESC-J04",
+    "ESC-J05",
+    "ESC-J06"
+  ],
+  "release_actual_runner_calls": 6,
+  "release_planned_calls_with_five_judgments_per_case": 30,
+  "source_l08": "../paypilot-l08-eval/cost-model.md",
+  "source_l08_sha256": "6fbb0ce4f23ce892887c27130e639fd042a3bff0d48ad5edfd93fe14d3191c90",
+  "models": [
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "money_usd": 0,
+      "measured_calibration_calls": 60,
+      "measured_calibration_seconds": 116.7420279700018,
+      "seconds_per_call": 1.9457004661666966,
+      "estimated_release_actual_seconds": 11.674202797000179,
+      "estimated_release_planned_seconds": 58.3710139850009,
+      "estimated_release_10x_actual_seconds": 116.7420279700018,
+      "estimated_release_10x_planned_seconds": 583.710139850009,
+      "two_call_time_estimate": {
+        "implemented": false,
+        "measured": false,
+        "seconds_per_evaluation": 3.891400932333393,
+        "calibration_seconds_12_cases_5_evaluations": 233.4840559400036
+      },
+      "predicted_seconds_per_call": [
+        1,
+        5
+      ],
+      "seconds_per_call_within_prediction": true,
+      "release_estimates_by_mode": [
+        {
+          "scope": "current_runner",
+          "evaluations": 6,
+          "calls_per_evaluation": 1,
+          "model_calls": 6,
+          "money_usd": 0,
+          "seconds": 11.674202797000179,
+          "minutes": 0.19457004661666966,
+          "measured": false,
+          "mode_implemented": true
+        },
+        {
+          "scope": "current_runner",
+          "evaluations": 6,
+          "calls_per_evaluation": 2,
+          "model_calls": 12,
+          "money_usd": 0,
+          "seconds": 23.348405594000358,
+          "minutes": 0.3891400932333393,
+          "measured": false,
+          "mode_implemented": false
+        },
+        {
+          "scope": "planned_five_judgments_per_case",
+          "evaluations": 30,
+          "calls_per_evaluation": 1,
+          "model_calls": 30,
+          "money_usd": 0,
+          "seconds": 58.3710139850009,
+          "minutes": 0.9728502330833483,
+          "measured": false,
+          "mode_implemented": true
+        },
+        {
+          "scope": "planned_five_judgments_per_case",
+          "evaluations": 30,
+          "calls_per_evaluation": 2,
+          "model_calls": 60,
+          "money_usd": 0,
+          "seconds": 116.7420279700018,
+          "minutes": 1.9457004661666966,
+          "measured": false,
+          "mode_implemented": false
+        }
+      ]
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "money_usd": 0,
+      "measured_calibration_calls": 60,
+      "measured_calibration_seconds": 68.64772173999518,
+      "seconds_per_call": 1.1441286956665864,
+      "estimated_release_actual_seconds": 6.864772173999518,
+      "estimated_release_planned_seconds": 34.32386086999759,
+      "estimated_release_10x_actual_seconds": 68.64772173999518,
+      "estimated_release_10x_planned_seconds": 343.2386086999759,
+      "two_call_time_estimate": {
+        "implemented": false,
+        "measured": false,
+        "seconds_per_evaluation": 2.2882573913331727,
+        "calibration_seconds_12_cases_5_evaluations": 137.29544347999035
+      },
+      "predicted_seconds_per_call": [
+        1,
+        5
+      ],
+      "seconds_per_call_within_prediction": true,
+      "release_estimates_by_mode": [
+        {
+          "scope": "current_runner",
+          "evaluations": 6,
+          "calls_per_evaluation": 1,
+          "model_calls": 6,
+          "money_usd": 0,
+          "seconds": 6.864772173999518,
+          "minutes": 0.11441286956665864,
+          "measured": false,
+          "mode_implemented": true
+        },
+        {
+          "scope": "current_runner",
+          "evaluations": 6,
+          "calls_per_evaluation": 2,
+          "model_calls": 12,
+          "money_usd": 0,
+          "seconds": 13.729544347999036,
+          "minutes": 0.22882573913331727,
+          "measured": false,
+          "mode_implemented": false
+        },
+        {
+          "scope": "planned_five_judgments_per_case",
+          "evaluations": 30,
+          "calls_per_evaluation": 1,
+          "model_calls": 30,
+          "money_usd": 0,
+          "seconds": 34.32386086999759,
+          "minutes": 0.5720643478332932,
+          "measured": false,
+          "mode_implemented": true
+        },
+        {
+          "scope": "planned_five_judgments_per_case",
+          "evaluations": 30,
+          "calls_per_evaluation": 2,
+          "model_calls": 60,
+          "money_usd": 0,
+          "seconds": 68.64772173999518,
+          "minutes": 1.1441286956665864,
+          "measured": false,
+          "mode_implemented": false
+        }
+      ]
+    }
+  ],
+  "release_time_formula": "seconds_per_call * evaluations * calls_per_evaluation"
+}

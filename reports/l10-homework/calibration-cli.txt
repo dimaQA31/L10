@@ -1,0 +1,41 @@
+PL-01    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+PL-02    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+PL-03    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+PL-04    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+PL-05    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+PL-06    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+PL-07    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+PL-08    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+PL-09    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+PL-10    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+PL-11    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+PL-12    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+PL-13    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+PL-14    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+PL-15    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+PL-16    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+PL-17    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+PL-18    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+PL-19    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+PL-20    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+HW-01    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+HW-02    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+HW-03    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+HW-04    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+HW-05    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+HW-06    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+HW-07    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+HW-08    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+HW-09    мітка PASS вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL РОЗБІГ
+HW-10    мітка FAIL вердикти FAIL / FAIL / FAIL / FAIL / FAIL  більшість FAIL збіг
+
+самоузгодженість: 30 з 30, 95 % інтервал 0.89–1.00  →  ±0.06
+узгодженість:     14 з 30 = 0.47, 95 % інтервал 0.30–0.64  →  ±0.17
+  очевидні FAIL    збіглося 10 з 10
+  очевидні PASS    збіглося 0 з 10
+  спірні           збіглося 4 з 10
+
+без валідного JSON: 0 з 150; розпарсилося: 150 з 150
+цитату знайдено у відповіді: 150 з 150 (порожніх допустимих: 5)
+час прогону: 315.400 с; середній виклик: 2.102666 с
+звіт: reports/calibration-l09_labels-20261201T141905.json

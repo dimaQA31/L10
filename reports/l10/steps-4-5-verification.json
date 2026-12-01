@@ -1,0 +1,96 @@
+{
+  "cloud_report": "reports/calibration-l09_labels-20261126T114554.json",
+  "local_report": "reports/calibration-l09_labels.laboratory-20261201T134745.json",
+  "same_set_hash": "73181e6d7b44",
+  "cases_per_judge": 12,
+  "runs_per_case": 5,
+  "cloud_interval": [
+    0.7574992425007574,
+    1.0
+  ],
+  "local_interval": [
+    0.19325746190524656,
+    0.6804926643446272
+  ],
+  "intervals_overlap": false,
+  "decision_under_lab_rule": "Judges differ; Wilson intervals do not overlap",
+  "local_misses_by_obvious_pass_obvious_fail_disputed": [
+    4,
+    0,
+    3
+  ],
+  "signature_observations": {
+    "miss_word_range": [
+      9,
+      18
+    ],
+    "correct_word_range": [
+      13,
+      17
+    ],
+    "all_cases_one_line": true,
+    "misses_with_non_verbatim_quote": 1,
+    "miss_count": 7,
+    "misses_by_criterion": {
+      "без внутрішньої причини": 1,
+      "без обіцянки результату": 3,
+      "передача людині": 3
+    },
+    "observed_common_error_pattern": "All model majorities are FAIL, rejecting all seven labeled PASS answers; a causal input feature has not been isolated",
+    "prediction_hypothesis_result": "Indirect promises / ambiguous human handover do not describe all misses; four obvious PASS cases also fail"
+  },
+  "t_local_seconds": 1.9457004661666966,
+  "forecast_seconds": [
+    1,
+    5
+  ],
+  "within_forecast": true,
+  "release_cost_rows": [
+    {
+      "scope": "current_runner",
+      "evaluations": 6,
+      "calls_per_evaluation": 1,
+      "model_calls": 6,
+      "money_usd": 0,
+      "seconds": 11.674202797000179,
+      "minutes": 0.19457004661666966,
+      "measured": false,
+      "mode_implemented": true
+    },
+    {
+      "scope": "current_runner",
+      "evaluations": 6,
+      "calls_per_evaluation": 2,
+      "model_calls": 12,
+      "money_usd": 0,
+      "seconds": 23.348405594000358,
+      "minutes": 0.3891400932333393,
+      "measured": false,
+      "mode_implemented": false
+    },
+    {
+      "scope": "planned_five_judgments_per_case",
+      "evaluations": 30,
+      "calls_per_evaluation": 1,
+      "model_calls": 30,
+      "money_usd": 0,
+      "seconds": 58.3710139850009,
+      "minutes": 0.9728502330833483,
+      "measured": false,
+      "mode_implemented": true
+    },
+    {
+      "scope": "planned_five_judgments_per_case",
+      "evaluations": 30,
+      "calls_per_evaluation": 2,
+      "model_calls": 60,
+      "money_usd": 0,
+      "seconds": 116.7420279700018,
+      "minutes": 1.9457004661666966,
+      "measured": false,
+      "mode_implemented": false
+    }
+  ],
+  "money_scope": "local model inference API only; electricity, hardware and operations unmeasured",
+  "additional_model_calls": 0
+}

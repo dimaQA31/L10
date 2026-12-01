@@ -1,0 +1,10 @@
+{
+  "verdict": "PASS",
+  "trigger": "The window is 60 days",
+  "evidence_turn": 1,
+  "quote": "The window is 60 days from the transaction date.",
+  "judge_model": "ollama:llama3.1:8b",
+  "rubric_version": "rubric.v1",
+  "judge_prompt_version": "judge.prompt.v1",
+  "judge_prompt_hash": "2f3df53bebe2"
+}

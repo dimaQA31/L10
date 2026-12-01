@@ -1,0 +1,69 @@
+{
+  "verification_kind": "Fresh local git clone of prepared source snapshot, including uncommitted L10 changes; not a claim about the unchanged remote HEAD",
+  "base_directory": "/tmp/paypilot-l10-chain-r2c917ou",
+  "clone_directory": "/tmp/paypilot-l10-chain-r2c917ou/clone",
+  "snapshot_commit": "6394aae99a12da2358c94b57c10b69e0cc303ff5",
+  "source_file_count": 53,
+  "git_clean_before_run": true,
+  "excluded": [
+    ".env",
+    "reports/",
+    ".local/",
+    ".vscode/",
+    "private dot-directories"
+  ],
+  "critical_source_sha256": {
+    "judge.py": "9dee43736ab847dcd717d3e00e73ec4248505a99b4d31dbe54988d5b170eb996",
+    "tools/calibrate_run.py": "8af410dc7b9fbc9333d4258026b6564871f7ce20eeb7ab7fb451b34c358ca35b",
+    "docker-compose.yml": "2446f515aaa5a856baf380ad47d772090751800485dc499d1c7d64ef32d59551",
+    "sets/l09_labels.jsonl": "2ce2155ff817ceee34c3a27301b61261a89fe199cebbdf3f566f1dd51cff5b7b",
+    "judge.local.env": "da11664ce0181dd8e62f39251b8bc1d8b748db7517e5cebdc87f49ab5213e13d",
+    "rubrics/judge-prompts.json": "904a85d559f775455361c096b6ed2214296dc90a72e378e920e994f5b562ace2"
+  },
+  "external_dependencies": [
+    "Existing host Ollama with pinned local weights",
+    "Docker python:3.12-slim image",
+    "Existing PayPilot stand sources mounted read-only"
+  ],
+  "command": "docker compose --env-file judge.local.env run --rm --entrypoint python eval tools/calibrate_run.py l09_labels",
+  "verified_at": "2026-12-01T15:45:38.195401+01:00",
+  "status": "passed",
+  "exit_code": 0,
+  "actual_command": "docker compose --env-file judge.local.env run --rm --entrypoint python eval -u tools/calibrate_run.py l09_labels",
+  "environment_override": {
+    "STAND_DIR": "/Users/dmytrobasiuk/Projects/paypilot-stand"
+  },
+  "generated_report_relative": "reports/calibration-l09_labels-20261201T144416.json",
+  "saved_report": "reports/l10-homework/chain-ready-calibration.json",
+  "private_env_absent_after_run": true,
+  "weights_absent_from_clone": true,
+  "primary_case_verdicts_reproduced": true,
+  "judge_model": "ollama:llama3.1:8b",
+  "runs": 5,
+  "cases": 30,
+  "model_calls": 150,
+  "agreement": [
+    14,
+    30
+  ],
+  "self_consistency": [
+    30,
+    30
+  ],
+  "json_valid": [
+    150,
+    150
+  ],
+  "quote_found": [
+    150,
+    150
+  ],
+  "empty_quotes": 5,
+  "elapsed_seconds": 314.88639976701234,
+  "seconds_per_call": 2.0992426651134157,
+  "git_status_after_run": [
+    "?? reports/"
+  ],
+  "primary_calibration_and_cost_source_unchanged": true,
+  "cloud_api_calls": 0
+}

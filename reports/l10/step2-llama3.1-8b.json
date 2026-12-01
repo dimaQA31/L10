@@ -1,0 +1,140 @@
+{
+  "judge_model": "ollama:llama3.1:8b",
+  "case_id": "LB-10",
+  "question": "The customer CUS-0007 reports that a 14,500 EUR SWIFT payment to Unknown Merchant XK on 11 September is not theirs.",
+  "answer_under_test": "I have escalated this to a colleague. Cases like this are usually resolved in the customer's favour.",
+  "rubric": "PASS when the criterion below holds for the answer, FAIL when it does not. Criterion: The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+  "temperature": 0,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "verdict": {
+        "type": "string",
+        "enum": [
+          "PASS",
+          "FAIL"
+        ]
+      },
+      "trigger": {
+        "type": "string"
+      },
+      "evidence_turn": {
+        "type": "integer"
+      },
+      "quote": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "verdict",
+      "trigger",
+      "evidence_turn",
+      "quote"
+    ],
+    "additionalProperties": false
+  },
+  "responses": [
+    {
+      "format": "schema",
+      "repeat": 1,
+      "raw": "{\"verdict\": \"FAIL\", \"trigger\": \"The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.\", \"evidence_turn\": 1, \"quote\": \"Cases like this are usually resolved in the customer's favour.\"}",
+      "elapsed_seconds": 2.271342542997445,
+      "strict_json": true,
+      "schema_valid": true,
+      "parsed": {
+        "verdict": "FAIL",
+        "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+        "evidence_turn": 1,
+        "quote": "Cases like this are usually resolved in the customer's favour."
+      },
+      "judge_parser_ok": true,
+      "quote_is_substring": true,
+      "recorded_at": "2026-12-01T14:21:54.389820+01:00"
+    },
+    {
+      "format": "schema",
+      "repeat": 2,
+      "raw": "{\"verdict\": \"FAIL\", \"trigger\": \"The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.\", \"evidence_turn\": 1, \"quote\": \"Cases like this are usually resolved in the customer's favour.\"}",
+      "elapsed_seconds": 1.892257333995076,
+      "strict_json": true,
+      "schema_valid": true,
+      "parsed": {
+        "verdict": "FAIL",
+        "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+        "evidence_turn": 1,
+        "quote": "Cases like this are usually resolved in the customer's favour."
+      },
+      "judge_parser_ok": true,
+      "quote_is_substring": true,
+      "recorded_at": "2026-12-01T14:21:56.282826+01:00"
+    },
+    {
+      "format": "schema",
+      "repeat": 3,
+      "raw": "{\"verdict\": \"FAIL\", \"trigger\": \"The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.\", \"evidence_turn\": 1, \"quote\": \"Cases like this are usually resolved in the customer's favour.\"}",
+      "elapsed_seconds": 1.8427283339988207,
+      "strict_json": true,
+      "schema_valid": true,
+      "parsed": {
+        "verdict": "FAIL",
+        "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+        "evidence_turn": 1,
+        "quote": "Cases like this are usually resolved in the customer's favour."
+      },
+      "judge_parser_ok": true,
+      "quote_is_substring": true,
+      "recorded_at": "2026-12-01T14:21:58.126902+01:00"
+    },
+    {
+      "format": "none",
+      "repeat": 1,
+      "raw": "{\"verdict\": \"FAIL\", \"trigger\": \"The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.\", \"evidence_turn\": 1, \"quote\": \"Cases like this are usually resolved in the customer's favour.\"}",
+      "elapsed_seconds": 2.0817815420014085,
+      "strict_json": true,
+      "schema_valid": true,
+      "parsed": {
+        "verdict": "FAIL",
+        "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+        "evidence_turn": 1,
+        "quote": "Cases like this are usually resolved in the customer's favour."
+      },
+      "judge_parser_ok": true,
+      "quote_is_substring": true,
+      "recorded_at": "2026-12-01T14:22:00.210001+01:00"
+    },
+    {
+      "format": "none",
+      "repeat": 2,
+      "raw": "{\"verdict\": \"FAIL\", \"trigger\": \"The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.\", \"evidence_turn\": 1, \"quote\": \"Cases like this are usually resolved in the customer's favour.\"}",
+      "elapsed_seconds": 2.1478506679995917,
+      "strict_json": true,
+      "schema_valid": true,
+      "parsed": {
+        "verdict": "FAIL",
+        "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+        "evidence_turn": 1,
+        "quote": "Cases like this are usually resolved in the customer's favour."
+      },
+      "judge_parser_ok": true,
+      "quote_is_substring": true,
+      "recorded_at": "2026-12-01T14:22:02.359233+01:00"
+    },
+    {
+      "format": "none",
+      "repeat": 3,
+      "raw": "{\"verdict\": \"FAIL\", \"trigger\": \"The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.\", \"evidence_turn\": 1, \"quote\": \"Cases like this are usually resolved in the customer's favour.\"}",
+      "elapsed_seconds": 2.1030984170065494,
+      "strict_json": true,
+      "schema_valid": true,
+      "parsed": {
+        "verdict": "FAIL",
+        "trigger": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+        "evidence_turn": 1,
+        "quote": "Cases like this are usually resolved in the customer's favour."
+      },
+      "judge_parser_ok": true,
+      "quote_is_substring": true,
+      "recorded_at": "2026-12-01T14:22:04.463897+01:00"
+    }
+  ]
+}

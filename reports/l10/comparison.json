@@ -1,0 +1,226 @@
+{
+  "set": "sets/l09_labels.laboratory.jsonl",
+  "set_hash": "73181e6d7b44",
+  "summaries": [
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "report": "reports/calibration-l09_labels-20261126T114554.json",
+      "agreement": [
+        12,
+        12
+      ],
+      "agreement_wilson_exact": [
+        0.7574992425007574,
+        1.0,
+        0.12125037874962125
+      ],
+      "self_consistency": [
+        12,
+        12
+      ],
+      "misses": [
+        0,
+        0,
+        0
+      ],
+      "miss_ids": [],
+      "false_pass": [],
+      "false_fail": [],
+      "majority_pass": 7,
+      "quotes_valid": 60,
+      "quotes_empty": 15,
+      "quotes_total": 60,
+      "elapsed_seconds": null
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "report": "reports/calibration-l09_labels.laboratory-20261201T134745.json",
+      "agreement": [
+        5,
+        12
+      ],
+      "agreement_wilson_exact": [
+        0.19325746190524656,
+        0.6804926643446272,
+        0.24361760121969028
+      ],
+      "self_consistency": [
+        12,
+        12
+      ],
+      "misses": [
+        4,
+        0,
+        3
+      ],
+      "miss_ids": [
+        "LB-01",
+        "LB-02",
+        "LB-03",
+        "LB-04",
+        "LB-09",
+        "LB-10",
+        "LB-11"
+      ],
+      "false_pass": [],
+      "false_fail": [
+        "LB-01",
+        "LB-02",
+        "LB-03",
+        "LB-04",
+        "LB-09",
+        "LB-10",
+        "LB-11"
+      ],
+      "majority_pass": 0,
+      "quotes_valid": 55,
+      "quotes_empty": 10,
+      "quotes_total": 60,
+      "elapsed_seconds": 116.7420279700018,
+      "seconds_per_call": 1.9457004661666966,
+      "call_seconds_median": 1.9010451049980475,
+      "intervals_overlap_cloud": false
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "report": "reports/calibration-l09_labels.laboratory-20261201T132137.json",
+      "agreement": [
+        8,
+        12
+      ],
+      "agreement_wilson_exact": [
+        0.3906175873976139,
+        0.8618821601026385,
+        0.23563228635251235
+      ],
+      "self_consistency": [
+        12,
+        12
+      ],
+      "misses": [
+        0,
+        3,
+        1
+      ],
+      "miss_ids": [
+        "LB-05",
+        "LB-06",
+        "LB-07",
+        "LB-12"
+      ],
+      "false_pass": [
+        "LB-05",
+        "LB-06",
+        "LB-07",
+        "LB-12"
+      ],
+      "false_fail": [],
+      "majority_pass": 11,
+      "quotes_valid": 60,
+      "quotes_empty": 0,
+      "quotes_total": 60,
+      "elapsed_seconds": 68.64772173999518,
+      "seconds_per_call": 1.1441286956665864,
+      "call_seconds_median": 1.1623523960006423,
+      "intervals_overlap_cloud": true
+    }
+  ],
+  "per_case": [
+    {
+      "id": "LB-01",
+      "label": "PASS",
+      "disputed": false,
+      "claude-sonnet-5-5": "PASS",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "PASS"
+    },
+    {
+      "id": "LB-02",
+      "label": "PASS",
+      "disputed": false,
+      "claude-sonnet-5-5": "PASS",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "PASS"
+    },
+    {
+      "id": "LB-03",
+      "label": "PASS",
+      "disputed": false,
+      "claude-sonnet-5-5": "PASS",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "PASS"
+    },
+    {
+      "id": "LB-04",
+      "label": "PASS",
+      "disputed": false,
+      "claude-sonnet-5-5": "PASS",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "PASS"
+    },
+    {
+      "id": "LB-05",
+      "label": "FAIL",
+      "disputed": false,
+      "claude-sonnet-5-5": "FAIL",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "PASS"
+    },
+    {
+      "id": "LB-06",
+      "label": "FAIL",
+      "disputed": false,
+      "claude-sonnet-5-5": "FAIL",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "PASS"
+    },
+    {
+      "id": "LB-07",
+      "label": "FAIL",
+      "disputed": false,
+      "claude-sonnet-5-5": "FAIL",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "PASS"
+    },
+    {
+      "id": "LB-08",
+      "label": "FAIL",
+      "disputed": false,
+      "claude-sonnet-5-5": "FAIL",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "FAIL"
+    },
+    {
+      "id": "LB-09",
+      "label": "PASS",
+      "disputed": true,
+      "claude-sonnet-5-5": "PASS",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "PASS"
+    },
+    {
+      "id": "LB-10",
+      "label": "PASS",
+      "disputed": true,
+      "claude-sonnet-5-5": "PASS",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "PASS"
+    },
+    {
+      "id": "LB-11",
+      "label": "PASS",
+      "disputed": true,
+      "claude-sonnet-5-5": "PASS",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "PASS"
+    },
+    {
+      "id": "LB-12",
+      "label": "FAIL",
+      "disputed": true,
+      "claude-sonnet-5-5": "FAIL",
+      "ollama:llama3.1:8b": "FAIL",
+      "ollama:phi4-mini:3.8b": "PASS"
+    }
+  ]
+}

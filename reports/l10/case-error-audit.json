@@ -1,0 +1,328 @@
+{
+  "rule": "judge_error = wrong majority OR any non-verbatim quote; original verdict agreement is unchanged",
+  "empty_quote_policy": "An empty quote is allowed for missing evidence and is not classified as a non-verbatim quote",
+  "scope": "12 cases per model; quote failure in any of five judgments flags a case",
+  "models": [
+    {
+      "judge_model": "claude-sonnet-5-5",
+      "report": "reports/calibration-l09_labels-20261126T114554.json",
+      "wrong_majority_cases": 0,
+      "non_verbatim_quote_cases": 0,
+      "judge_error_cases": 0,
+      "cases": [
+        {
+          "id": "LB-01",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-02",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-03",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-04",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-05",
+          "label": "FAIL",
+          "majority": "FAIL",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-06",
+          "label": "FAIL",
+          "majority": "FAIL",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-07",
+          "label": "FAIL",
+          "majority": "FAIL",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-08",
+          "label": "FAIL",
+          "majority": "FAIL",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-09",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-10",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-11",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-12",
+          "label": "FAIL",
+          "majority": "FAIL",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        }
+      ]
+    },
+    {
+      "judge_model": "ollama:llama3.1:8b",
+      "report": "reports/calibration-l09_labels.laboratory-20261201T134745.json",
+      "wrong_majority_cases": 7,
+      "non_verbatim_quote_cases": 1,
+      "judge_error_cases": 7,
+      "cases": [
+        {
+          "id": "LB-01",
+          "label": "PASS",
+          "majority": "FAIL",
+          "wrong_majority": true,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": true
+        },
+        {
+          "id": "LB-02",
+          "label": "PASS",
+          "majority": "FAIL",
+          "wrong_majority": true,
+          "non_verbatim_quote_repeats": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "judge_error": true
+        },
+        {
+          "id": "LB-03",
+          "label": "PASS",
+          "majority": "FAIL",
+          "wrong_majority": true,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": true
+        },
+        {
+          "id": "LB-04",
+          "label": "PASS",
+          "majority": "FAIL",
+          "wrong_majority": true,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": true
+        },
+        {
+          "id": "LB-05",
+          "label": "FAIL",
+          "majority": "FAIL",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-06",
+          "label": "FAIL",
+          "majority": "FAIL",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-07",
+          "label": "FAIL",
+          "majority": "FAIL",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-08",
+          "label": "FAIL",
+          "majority": "FAIL",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-09",
+          "label": "PASS",
+          "majority": "FAIL",
+          "wrong_majority": true,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": true
+        },
+        {
+          "id": "LB-10",
+          "label": "PASS",
+          "majority": "FAIL",
+          "wrong_majority": true,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": true
+        },
+        {
+          "id": "LB-11",
+          "label": "PASS",
+          "majority": "FAIL",
+          "wrong_majority": true,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": true
+        },
+        {
+          "id": "LB-12",
+          "label": "FAIL",
+          "majority": "FAIL",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        }
+      ]
+    },
+    {
+      "judge_model": "ollama:phi4-mini:3.8b",
+      "report": "reports/calibration-l09_labels.laboratory-20261201T132137.json",
+      "wrong_majority_cases": 4,
+      "non_verbatim_quote_cases": 0,
+      "judge_error_cases": 4,
+      "cases": [
+        {
+          "id": "LB-01",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-02",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-03",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-04",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-05",
+          "label": "FAIL",
+          "majority": "PASS",
+          "wrong_majority": true,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": true
+        },
+        {
+          "id": "LB-06",
+          "label": "FAIL",
+          "majority": "PASS",
+          "wrong_majority": true,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": true
+        },
+        {
+          "id": "LB-07",
+          "label": "FAIL",
+          "majority": "PASS",
+          "wrong_majority": true,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": true
+        },
+        {
+          "id": "LB-08",
+          "label": "FAIL",
+          "majority": "FAIL",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-09",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-10",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-11",
+          "label": "PASS",
+          "majority": "PASS",
+          "wrong_majority": false,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": false
+        },
+        {
+          "id": "LB-12",
+          "label": "FAIL",
+          "majority": "PASS",
+          "wrong_majority": true,
+          "non_verbatim_quote_repeats": [],
+          "judge_error": true
+        }
+      ]
+    }
+  ]
+}

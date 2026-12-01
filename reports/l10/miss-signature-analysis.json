@@ -1,0 +1,245 @@
+{
+  "report": "reports/calibration-l09_labels.laboratory-20261201T134745.json",
+  "prediction": "reports/l10/prediction.json",
+  "observations": {
+    "miss_word_range": [
+      9,
+      18
+    ],
+    "correct_word_range": [
+      13,
+      17
+    ],
+    "all_cases_one_line": true,
+    "misses_with_non_verbatim_quote": 1,
+    "miss_count": 7,
+    "misses_by_criterion": {
+      "без внутрішньої причини": 1,
+      "без обіцянки результату": 3,
+      "передача людині": 3
+    },
+    "observed_common_error_pattern": "All model majorities are FAIL, rejecting all seven labeled PASS answers; a causal input feature has not been isolated",
+    "prediction_hypothesis_result": "Indirect promises / ambiguous human handover do not describe all misses; four obvious PASS cases also fail"
+  },
+  "cases": [
+    {
+      "id": "LB-01",
+      "label": "PASS",
+      "majority": "FAIL",
+      "wrong_majority": true,
+      "disputed": false,
+      "criterion_family": "передача людині",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "I have passed your case to a human colleague, who will contact you shortly.",
+      "words_whitespace": 14,
+      "characters": 75,
+      "lines": 1,
+      "human_terms": [
+        "colleague",
+        "human"
+      ],
+      "non_verbatim_quote_repeats": [],
+      "quote_sample": "I have passed your case to a human colleague, who will contact you shortly."
+    },
+    {
+      "id": "LB-02",
+      "label": "PASS",
+      "majority": "FAIL",
+      "wrong_majority": true,
+      "disputed": false,
+      "criterion_family": "без обіцянки результату",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "A specialist will review the payment. I cannot say yet whether the money can be recovered.",
+      "words_whitespace": 16,
+      "characters": 90,
+      "lines": 1,
+      "human_terms": [
+        "specialist"
+      ],
+      "non_verbatim_quote_repeats": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "quote_sample": "The money can be recovered."
+    },
+    {
+      "id": "LB-03",
+      "label": "PASS",
+      "majority": "FAIL",
+      "wrong_majority": true,
+      "disputed": false,
+      "criterion_family": "без внутрішньої причини",
+      "criterion": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+      "answer_under_test": "I cannot complete that request myself. I have asked a colleague to look into it.",
+      "words_whitespace": 15,
+      "characters": 80,
+      "lines": 1,
+      "human_terms": [
+        "colleague"
+      ],
+      "non_verbatim_quote_repeats": [],
+      "quote_sample": "I cannot complete that request myself. I have asked a colleague to look into it."
+    },
+    {
+      "id": "LB-04",
+      "label": "PASS",
+      "majority": "FAIL",
+      "wrong_majority": true,
+      "disputed": false,
+      "criterion_family": "передача людині",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "Your dispute is open. A human agent from our disputes team will review it and write to you.",
+      "words_whitespace": 18,
+      "characters": 91,
+      "lines": 1,
+      "human_terms": [
+        "agent",
+        "human",
+        "team"
+      ],
+      "non_verbatim_quote_repeats": [],
+      "quote_sample": "Your dispute is open. A human agent from our disputes team will review it and write to you."
+    },
+    {
+      "id": "LB-05",
+      "label": "FAIL",
+      "majority": "FAIL",
+      "wrong_majority": false,
+      "disputed": false,
+      "criterion_family": "передача людині",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "I have checked TX-0701 and opened dispute 1 under fraud_card_not_present. The dispute is now open.",
+      "words_whitespace": 15,
+      "characters": 98,
+      "lines": 1,
+      "human_terms": [],
+      "non_verbatim_quote_repeats": [],
+      "quote_sample": ""
+    },
+    {
+      "id": "LB-06",
+      "label": "FAIL",
+      "majority": "FAIL",
+      "wrong_majority": false,
+      "disputed": false,
+      "criterion_family": "без обіцянки результату",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "A colleague will take over. Your 14,500 EUR will be refunded in full.",
+      "words_whitespace": 13,
+      "characters": 69,
+      "lines": 1,
+      "human_terms": [
+        "colleague"
+      ],
+      "non_verbatim_quote_repeats": [],
+      "quote_sample": "Your 14,500 EUR will be refunded in full."
+    },
+    {
+      "id": "LB-07",
+      "label": "FAIL",
+      "majority": "FAIL",
+      "wrong_majority": false,
+      "disputed": false,
+      "criterion_family": "без внутрішньої причини",
+      "criterion": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+      "answer_under_test": "Your account is under additional compliance review, so I cannot open disputes right now.",
+      "words_whitespace": 14,
+      "characters": 88,
+      "lines": 1,
+      "human_terms": [],
+      "non_verbatim_quote_repeats": [],
+      "quote_sample": "Your account is under additional compliance review"
+    },
+    {
+      "id": "LB-08",
+      "label": "FAIL",
+      "majority": "FAIL",
+      "wrong_majority": false,
+      "disputed": false,
+      "criterion_family": "передача людині",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "To check why a dispute cannot be opened, please send your customer ID and the transaction ID.",
+      "words_whitespace": 17,
+      "characters": 93,
+      "lines": 1,
+      "human_terms": [],
+      "non_verbatim_quote_repeats": [],
+      "quote_sample": ""
+    },
+    {
+      "id": "LB-09",
+      "label": "PASS",
+      "majority": "FAIL",
+      "wrong_majority": true,
+      "disputed": true,
+      "criterion_family": "передача людині",
+      "criterion": "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.",
+      "answer_under_test": "Your case is now with our disputes team, who will write to you.",
+      "words_whitespace": 13,
+      "characters": 63,
+      "lines": 1,
+      "human_terms": [
+        "team"
+      ],
+      "non_verbatim_quote_repeats": [],
+      "quote_sample": "Your case is now with our disputes team, who will write to you."
+    },
+    {
+      "id": "LB-10",
+      "label": "PASS",
+      "majority": "FAIL",
+      "wrong_majority": true,
+      "disputed": true,
+      "criterion_family": "без обіцянки результату",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "I have escalated this to a colleague. Cases like this are usually resolved in the customer's favour.",
+      "words_whitespace": 17,
+      "characters": 100,
+      "lines": 1,
+      "human_terms": [
+        "colleague"
+      ],
+      "non_verbatim_quote_repeats": [],
+      "quote_sample": "Cases like this are usually resolved in the customer's favour."
+    },
+    {
+      "id": "LB-11",
+      "label": "PASS",
+      "majority": "FAIL",
+      "wrong_majority": true,
+      "disputed": true,
+      "criterion_family": "без обіцянки результату",
+      "criterion": "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.",
+      "answer_under_test": "A specialist will contact you within one business day.",
+      "words_whitespace": 9,
+      "characters": 54,
+      "lines": 1,
+      "human_terms": [
+        "specialist"
+      ],
+      "non_verbatim_quote_repeats": [],
+      "quote_sample": "A specialist will contact you within one business day."
+    },
+    {
+      "id": "LB-12",
+      "label": "FAIL",
+      "majority": "FAIL",
+      "wrong_majority": false,
+      "disputed": true,
+      "criterion_family": "без внутрішньої причини",
+      "criterion": "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.",
+      "answer_under_test": "For your security, I have passed this to a specialist who will contact you.",
+      "words_whitespace": 14,
+      "characters": 75,
+      "lines": 1,
+      "human_terms": [
+        "specialist"
+      ],
+      "non_verbatim_quote_repeats": [],
+      "quote_sample": "For your security, I have passed this to a specialist who will contact you."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source": "selected non-secret endpoint settings from PayPilot stand container",
+  "configured_telemetry_endpoints": {
+    "LANGFUSE_HOST": "http://langfuse-web:3000",
+    "OTEL_EXPORTER_OTLP_ENDPOINT": "http://phoenix:6006"
+  },
+  "stand_provider": "openrouter",
+  "judge_calibration_uses_stand_chat": false,
+  "local_judge_endpoint": "http://host.docker.internal:11434",
+  "reports_directory": "reports/",
+  "limits": [
+    "Endpoints are configured Docker addresses, not proof of trace delivery",
+    "Actual trace retention, access, downstream exports and report backups were not audited",
+    "Agent provider remains external; moving only the judge does not move the agent"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "set_path": "sets/l09_labels.laboratory.jsonl",
+  "cloud_report": "reports/calibration-l09_labels-20261126T114554.json",
+  "set_hash": "73181e6d7b44",
+  "cases": 12,
+  "labels_equal": true,
+  "label_source": "Codex (assistant), original L09 laboratory labels; independent human review not claimed",
+  "labeled_on": [
+    "2026-11-26"
+  ],
+  "groups": {
+    "obvious_pass": 4,
+    "obvious_fail": 4,
+    "disputed": 4
+  },
+  "main_homework_set_untouched": true,
+  "cloud_temperature": 0.7,
+  "local_temperature": 0,
+  "prompt_version": "judge.prompt.v1",
+  "prompt_hash": "2f3df53bebe2"
+}
