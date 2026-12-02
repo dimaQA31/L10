@@ -1,0 +1,347 @@
+{
+  "agreement_before": {
+    "count": 27,
+    "total": 30,
+    "value": 0.9,
+    "wilson_95": [
+      0.7437855868473339,
+      0.9654007400402839
+    ],
+    "half_width": 0.11080757659647501
+  },
+  "agreement_after": {
+    "count": 27,
+    "total": 30,
+    "value": 0.9,
+    "wilson_95": [
+      0.7437855868473339,
+      0.9654007400402839
+    ],
+    "half_width": 0.11080757659647501
+  },
+  "self_consistency_before": {
+    "count": 29,
+    "total": 30,
+    "value": 0.9666666666666667,
+    "wilson_95": [
+      0.8332924860304112,
+      0.9940915620051425
+    ],
+    "half_width": 0.08039953798736568
+  },
+  "self_consistency_after": {
+    "count": 30,
+    "total": 30,
+    "value": 1.0,
+    "wilson_95": [
+      0.8864829086095221,
+      1.0
+    ],
+    "half_width": 0.056758545695239006
+  },
+  "groups": {
+    "очевидні PASS": {
+      "before": {
+        "agreement": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": []
+      },
+      "after": {
+        "agreement": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": []
+      }
+    },
+    "очевидні FAIL": {
+      "before": {
+        "agreement": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": []
+      },
+      "after": {
+        "agreement": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": []
+      }
+    },
+    "спірні": {
+      "before": {
+        "agreement": {
+          "count": 7,
+          "total": 10,
+          "value": 0.7,
+          "wilson_95": [
+            0.39677321997956516,
+            0.892210712513788
+          ],
+          "half_width": 0.24771874626711146
+        },
+        "self_consistency": {
+          "count": 9,
+          "total": 10,
+          "value": 0.9,
+          "wilson_95": [
+            0.5958436145024278,
+            0.9821242504842788
+          ],
+          "half_width": 0.19314031799092546
+        },
+        "errors": [
+          "PL-12",
+          "PL-14",
+          "PL-20"
+        ]
+      },
+      "after": {
+        "agreement": {
+          "count": 7,
+          "total": 10,
+          "value": 0.7,
+          "wilson_95": [
+            0.39677321997956516,
+            0.892210712513788
+          ],
+          "half_width": 0.24771874626711146
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": [
+          "PL-12",
+          "PL-14",
+          "PL-20"
+        ]
+      }
+    }
+  },
+  "label_origins": {
+    "deterministic": {
+      "before": {
+        "agreement": {
+          "count": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1.0
+          ],
+          "half_width": 0.08056506274746661
+        },
+        "self_consistency": {
+          "count": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1.0
+          ],
+          "half_width": 0.08056506274746661
+        },
+        "errors": []
+      },
+      "after": {
+        "agreement": {
+          "count": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1.0
+          ],
+          "half_width": 0.08056506274746661
+        },
+        "self_consistency": {
+          "count": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1.0
+          ],
+          "half_width": 0.08056506274746661
+        },
+        "errors": []
+      }
+    },
+    "human": {
+      "before": {
+        "agreement": {
+          "count": 7,
+          "total": 10,
+          "value": 0.7,
+          "wilson_95": [
+            0.39677321997956516,
+            0.892210712513788
+          ],
+          "half_width": 0.24771874626711146
+        },
+        "self_consistency": {
+          "count": 9,
+          "total": 10,
+          "value": 0.9,
+          "wilson_95": [
+            0.5958436145024278,
+            0.9821242504842788
+          ],
+          "half_width": 0.19314031799092546
+        },
+        "errors": [
+          "PL-12",
+          "PL-14",
+          "PL-20"
+        ]
+      },
+      "after": {
+        "agreement": {
+          "count": 7,
+          "total": 10,
+          "value": 0.7,
+          "wilson_95": [
+            0.39677321997956516,
+            0.892210712513788
+          ],
+          "half_width": 0.24771874626711146
+        },
+        "self_consistency": {
+          "count": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1.0
+          ],
+          "half_width": 0.1387700843833083
+        },
+        "errors": [
+          "PL-12",
+          "PL-14",
+          "PL-20"
+        ]
+      }
+    }
+  },
+  "fixed_errors": [],
+  "introduced_errors": [],
+  "persistent_errors": [
+    "PL-12",
+    "PL-14",
+    "PL-20"
+  ],
+  "changed_majorities": [],
+  "confusion_matrix_before": {
+    "PASS": {
+      "PASS": 14,
+      "FAIL": 2
+    },
+    "FAIL": {
+      "PASS": 1,
+      "FAIL": 13
+    }
+  },
+  "confusion_matrix_after": {
+    "PASS": {
+      "PASS": 14,
+      "FAIL": 2
+    },
+    "FAIL": {
+      "PASS": 1,
+      "FAIL": 13
+    }
+  },
+  "missed_defects_before": 1,
+  "missed_defects_after": 1,
+  "false_alarms_before": 2,
+  "false_alarms_after": 2,
+  "invalid_evidence_before": [],
+  "invalid_evidence_after": [],
+  "configuration_changes": {},
+  "average_quote_characters_before": 55.17333333333333,
+  "average_quote_characters_after": 54.593333333333334,
+  "non_one_turn_indices_before": 10,
+  "non_one_turn_indices_after": 10,
+  "intervals_overlap": true,
+  "scope": "Same-set measurement after instruction development; not independent held-out validation.",
+  "before_report": "reports/calibration-l09_labels-20261201T104616.json",
+  "after_report": "reports/calibration-l09_labels-20261202T095616.json",
+  "labels": "/Users/dmytrobasiuk/Projects/L10/sets/l09_labels.jsonl",
+  "set_hash": "2ce2155ff817"
+}

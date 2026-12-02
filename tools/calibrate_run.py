@@ -109,6 +109,7 @@ def main():
                      "rubric_version": RUBRIC_VERSION,
                      "judge_prompt_version": JUDGE_PROMPT_VERSION,
                      "judge_prompt_hash": JUDGE_PROMPT_HASH}
+                r.update(getattr(error, "metadata", {}))
             r["elapsed_seconds"] = time.perf_counter() - call_started
             r["json_valid"] = r["verdict"] != "ERROR"
             r["quote_found"] = r["json_valid"] and r["quote"] in c["answer_under_test"]
@@ -162,6 +163,15 @@ def main():
            "self_consistency_wilson": [round(slo, 3), round(shi, 3)],
            "agreement_wilson": [round(lo, 3), round(hi, 3)],
            "groups": groups, "cases": rows}
+    if not local:
+        metered = [j for j in all_judgments if isinstance(j.get("usage"), dict)]
+        token_fields = ("input_tokens", "output_tokens", "cache_creation_input_tokens",
+                        "cache_read_input_tokens")
+        out["usage_calls"] = [len(metered), calls]
+        out["usage"] = {key: sum(j["usage"].get(key, 0) for j in metered)
+                        for key in token_fields}
+        out["api_attempts"] = sum(j.get("api_attempts", 1) for j in all_judgments)
+        out["response_models"] = dict(Counter(j.get("response_model") for j in metered))
     f = rep / f"calibration-{name}-{time.strftime('%Y%m%dT%H%M%S')}.json"
     f.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
     print("звіт:", f.relative_to(ROOT))

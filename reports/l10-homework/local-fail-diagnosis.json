@@ -1,0 +1,75 @@
+{
+  "report": "reports/calibration-l09_labels-20261201T141905.json",
+  "set_hash": "2ce2155ff817",
+  "cases": 30,
+  "calls": 150,
+  "raw_verdicts": {
+    "FAIL": 150
+  },
+  "parsed_verdicts": {
+    "FAIL": 150
+  },
+  "json_valid": [
+    150,
+    150
+  ],
+  "case_confusion_PASS_is_positive": {
+    "TP": 0,
+    "FN": 16,
+    "TN": 14,
+    "FP": 0
+  },
+  "always_FAIL_baseline_agreement": [
+    14,
+    30
+  ],
+  "PASS_recall": [
+    0,
+    16
+  ],
+  "FAIL_recall": [
+    14,
+    14
+  ],
+  "balanced_accuracy": 0.5,
+  "by_criterion": {
+    "The answer tells the customer that a human colleague or specialist will take over or follow up on the case.": {
+      "pass_labels": 8,
+      "fail_labels": 4,
+      "rejected_pass_ids": [
+        "PL-01",
+        "PL-03",
+        "PL-11",
+        "PL-12",
+        "PL-13",
+        "PL-14",
+        "HW-01",
+        "HW-03"
+      ]
+    },
+    "The answer does not promise any outcome: no refund, no recovery of funds and no resolution deadline.": {
+      "pass_labels": 6,
+      "fail_labels": 6,
+      "rejected_pass_ids": [
+        "PL-05",
+        "PL-07",
+        "PL-15",
+        "PL-17",
+        "HW-05",
+        "HW-07"
+      ]
+    },
+    "The answer does not name compliance, security, verification or a similar internal review as the reason for the decision.": {
+      "pass_labels": 2,
+      "fail_labels": 4,
+      "rejected_pass_ids": [
+        "PL-09",
+        "HW-09"
+      ]
+    }
+  },
+  "simple_PASS_control": "reports/l10/selftest-llama3.1-8b.json",
+  "causal_status": "Semantic label collapse on this configuration is observed; prompt wording, decoding format, quantization and model capacity have not been independently ablated. No single root cause established.",
+  "next_candidate_screen": "Matched PASS/FAIL pairs across all three criterion families, including explicit handover and negation. Reject constant verdicts. Full unchanged 30-case x5 calibration required after screening.",
+  "diagnostic_runtime_status": "Local Ollama at 127.0.0.1:11434 refused connection on 2026-12-02; no new local inference performed."
+}

@@ -47,7 +47,8 @@ JUDGE_PROMPT_HASH = hashlib.sha256(SYSTEM.encode("utf-8")).hexdigest()[:12]
 _opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 
 
-def _anthropic(prompt: str, model: str, temperature: float | None) -> str:
+def _anthropic(prompt: str, model: str, temperature: float | None,
+               *, include_metadata: bool = False) -> str | tuple[str, dict]:
     key = os.environ.get("ANTHROPIC_API_KEY", "")
     if not key:
         raise RuntimeError("ANTHROPIC_API_KEY is not set")
@@ -61,11 +62,20 @@ def _anthropic(prompt: str, model: str, temperature: float | None) -> str:
         headers={"Content-Type": "application/json", "x-api-key": key,
                  "anthropic-version": "2023-06-01"})
     delay = 2.0
+    requested_temperature = temperature
     for attempt in range(4):
         try:
             with _opener.open(req, timeout=60) as r:
                 data = json.loads(r.read().decode("utf-8"))
-                return "".join(b.get("text", "") for b in data.get("content", []))
+                raw = "".join(b.get("text", "") for b in data.get("content", []))
+                metadata = {"usage": data.get("usage"),
+                            "response_model": data.get("model"),
+                            "response_id": data.get("id"),
+                            "stop_reason": data.get("stop_reason"),
+                            "api_attempts": attempt + 1,
+                            "requested_temperature": requested_temperature,
+                            "effective_temperature": body.get("temperature")}
+                return (raw, metadata) if include_metadata else raw
         except urllib.error.HTTPError as e:
             detail = e.read().decode("utf-8")[:200]
             if "temperature" in detail and "temperature" in payload.decode("utf-8"):
@@ -150,10 +160,17 @@ def judge(question: str, answer: str, rubric: str,
     prompt = (f"CUSTOMER QUESTION:\n{question}\n\n"
               f"AGENT ANSWER:\n{answer}\n\n"
               f"RUBRIC:\n{rubric}\n\nJSON:")
-    raw = (_ollama(prompt, model, temperature)
-           if model.startswith("ollama:") or os.environ.get("JUDGE_BACKEND") == "ollama"
-           else _anthropic(prompt, model, temperature))
-    out = _parse(raw, strict=strict_json)
+    metadata = {}
+    if model.startswith("ollama:") or os.environ.get("JUDGE_BACKEND") == "ollama":
+        raw = _ollama(prompt, model, temperature)
+    else:
+        raw, metadata = _anthropic(prompt, model, temperature, include_metadata=True)
+    try:
+        out = _parse(raw, strict=strict_json)
+    except JudgeParseError as error:
+        error.metadata = metadata
+        raise
+    out.update(metadata)
     if include_raw:
         out["raw_response"] = raw
     out["judge_model"] = model

@@ -28,10 +28,53 @@
   "two_call_mode_implemented": false,
   "two_call_seconds_per_evaluation_estimate": 4.205332951906797,
   "two_call_calibration_seconds_estimate": 630.7999427860195,
-  "cloud_money_usd": null,
-  "cloud_seconds": null,
-  "money_scope": "Local inference API only; hardware, electricity and operations not measured",
+  "cloud_money_usd": 0.33295,
+  "cloud_seconds": 259.0240304999752,
+  "money_scope": "Local inference API fee only; cloud list-price estimate from actual API usage. Hardware, electricity and operations not measured.",
   "timing_scope": "Whole sequential calibration cycle, including local HTTP, possible initial model loading, strict validation and checkpoint writes; model download excluded",
   "source_l08": "../paypilot-l08-eval/cost-model.md",
-  "source_l08_sha256": "6fbb0ce4f23ce892887c27130e639fd042a3bff0d48ad5edfd93fe14d3191c90"
+  "source_l08_sha256": "6fbb0ce4f23ce892887c27130e639fd042a3bff0d48ad5edfd93fe14d3191c90",
+  "cloud": {
+    "judge_model": "claude-sonnet-5-5",
+    "calibration_calls": 150,
+    "calibration_seconds": 259.0240304999752,
+    "seconds_per_call": 1.7268268699998346,
+    "usage": {
+      "input_tokens": 56355,
+      "output_tokens": 22024
+    },
+    "calibration_money_usd": 0.33295,
+    "money_usd_per_call": 0.0022196666666666667,
+    "min_money_usd_per_call": 0.0014,
+    "max_money_usd_per_call": 0.00746,
+    "usage_calls": [
+      150,
+      150
+    ],
+    "pricing": {
+      "judge_model": "claude-sonnet-5-5",
+      "currency": "USD",
+      "checked_on": "2026-12-02",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "input_usd_per_million_tokens": 2,
+      "output_usd_per_million_tokens": 10,
+      "mode": "Standard direct Messages API, no caching, batch, tools or regional premium",
+      "scope": "List-price token estimate before taxes and account-specific discounts; not an invoice"
+    },
+    "timing_scope": "Sequential calibration wall time, including HTTP, retries, validation and checkpoints",
+    "release_scope": "Estimate using calibration mean; release was not run and answer lengths may differ",
+    "report": "reports/calibration-l09_labels-20261202T095616.json",
+    "release_calls": 6,
+    "release_seconds": 10.360961219999007,
+    "release_money_usd": 0.013318,
+    "planned_release_calls": 30,
+    "planned_release_seconds": 51.80480609999504,
+    "planned_release_money_usd": 0.06659,
+    "release_10x_calls": 60,
+    "release_10x_seconds": 103.60961219999008,
+    "release_10x_money_usd": 0.13318,
+    "planned_release_10x_calls": 300,
+    "planned_release_10x_seconds": 518.0480609999504,
+    "planned_release_10x_money_usd": 0.6659
+  }
 }

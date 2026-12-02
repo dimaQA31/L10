@@ -1,0 +1,10 @@
+{
+  "judge_model": "claude-sonnet-5-5",
+  "currency": "USD",
+  "checked_on": "2026-12-02",
+  "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "input_usd_per_million_tokens": 2,
+  "output_usd_per_million_tokens": 10,
+  "mode": "Standard direct Messages API, no caching, batch, tools or regional premium",
+  "scope": "List-price token estimate before taxes and account-specific discounts; not an invoice"
+}

@@ -26,9 +26,16 @@ for r in (a, b):
     passes = sum(c["majority"] == "PASS" for c in r["cases"])
     elapsed = r.get("elapsed_seconds")
     elapsed_text = f"{elapsed:.3f} с" if elapsed is not None else "— (не збережено)"
+    temperature_text = f'temp={r["temperature"]}'
+    if not r['judge_model'].startswith('ollama:'):
+        sent = [j['effective_temperature'] for c in r['cases'] for j in c.get('judgments', [])
+                if 'effective_temperature' in j]
+        sent_text = ('provider default (parameter omitted)' if sent and all(t is None for t in sent)
+                     else str(sorted(set(map(str, sent)))) if sent else 'not recorded')
+        temperature_text = f'temp_requested={r["temperature"]}; temp_sent={sent_text}'
     print(f'{r["judge_model"]:<28} узгодженість {k}/{n} = {p:.2f} ({lo:.2f}–{hi:.2f}, ±{h:.2f}); '
           f'самоузгодженість {sc[0]}/{sc[1]}; більшість PASS: {passes}/{n}; '
-          f'temp={r["temperature"]}; elapsed={elapsed_text}')
+          f'{temperature_text}; elapsed={elapsed_text}')
 (pa, loa, hia, _), (pb, lob, hib, _) = (wilson(*r["agreement"]) for r in (a, b))
 overlap = max(loa, lob) <= min(hia, hib)
 print("інтервали перекриваються: судді за цим набором НЕ розрізняються" if overlap

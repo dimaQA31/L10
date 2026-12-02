@@ -1,0 +1,62 @@
+{
+  "requested_on": "2026-12-02",
+  "status": "completed",
+  "set": "sets/l09_labels.jsonl",
+  "set_hash": "2ce2155ff817",
+  "cases": 30,
+  "runs": 5,
+  "intended_calls": 150,
+  "completed_calls": 150,
+  "configuration": "judge.cloud.env",
+  "destination": "https://api.anthropic.com/v1/messages",
+  "payload": "Customer question, recorded agent answer, per-case rubric and judge system prompt; labels are not sent",
+  "credential_source": "../paypilot-l09-eval/.env (value never logged or copied)",
+  "initial_attempt": "Sandbox DNS failure before any API response",
+  "user_authorization_requested": true,
+  "elapsed_seconds": 259.0240304999752,
+  "usage": {
+    "input_tokens": 56355,
+    "output_tokens": 22024,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "money_usd": 0.33295,
+  "pricing": "reports/l10-homework/cloud-pricing.json",
+  "calculation_tool": "tools/cloud_calibration_cost.py",
+  "user_authorization": "Explicit user reply: allowed",
+  "authorized_on": "2026-12-02",
+  "completed_at": "2026-12-02T08:56:16.442650+00:00",
+  "report": "reports/calibration-l09_labels-20261202T095616.json",
+  "seconds_per_call": 1.7268268699998346,
+  "usage_calls": [
+    150,
+    150
+  ],
+  "money_usd_per_call": 0.0022196666666666667,
+  "release_calls": 6,
+  "release_money_usd": 0.013318,
+  "release_seconds": 10.360961219999007,
+  "api_attempts": 300,
+  "requested_temperature": 0.7,
+  "temperature_parameter_sent": null,
+  "temperature_status": "All 150 results obtained with parameter omitted after rejection of temperature=0.7; provider default numerical value not measured",
+  "agreement": [
+    27,
+    30
+  ],
+  "self_consistency": [
+    30,
+    30
+  ],
+  "json_valid": [
+    150,
+    150
+  ],
+  "quote_found": [
+    150,
+    150
+  ],
+  "analysis": "reports/l10-homework/cloud-rerun-analysis.json",
+  "approval_history": "Rejected twice, including after verifying repository-copy provenance, identical dataset/configuration and training-data source tags",
+  "historical_rejection_reason": "Potentially sensitive customer/payment-related evaluation payload sent to Anthropic with a sibling project's credential requires explicit user authorization for payload, destination and credential source"
+}

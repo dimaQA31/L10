@@ -3,13 +3,18 @@
   "selected_judge_model": "claude-sonnet-5-5",
   "selected_configuration": "judge.cloud.env",
   "selected_prompt_version": "judge.prompt.v1",
-  "selected_temperature": 0.7,
+  "selected_temperature": null,
   "selected_role": "release auxiliary signal; disputed cases require human review",
   "evaluated_local_configuration": "judge.local.env",
   "evaluated_local_model": "ollama:llama3.1:8b",
   "local_model_digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
   "local_mode": "single",
   "local_report": "reports/calibration-l09_labels-20261201T141905.json",
-  "cloud_report": "reports/calibration-l09_labels-20261201T104616.json",
-  "local_configuration_is_selected_for_release": false
+  "cloud_report": "reports/calibration-l09_labels-20261202T095616.json",
+  "local_configuration_is_selected_for_release": false,
+  "previous_cloud_report": "reports/calibration-l09_labels-20261201T104616.json",
+  "selected_requested_temperature": 0.7,
+  "selected_temperature_note": "Configured request 0.7 rejected by API; observed successful requests omit temperature and use provider default",
+  "cloud_cost_report": "reports/l10-homework/cost.json",
+  "cloud_rerun_date": "2026-12-02"
 }
